@@ -116,3 +116,6 @@ batch 23 committed c5182a3
 [2026-11-19 01:23 CST] batch 24 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 评分0/1零降级组件，编译3/3零错误
 [2026-11-19 01:24 CST] batch 24 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法184文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
 batch 24 committed 25f9736
+[2026-11-19 01:25 CST] batch 25 | VxFooter-DKxE7um7 / VxTabs.vue_vue_type_script_setup_true_lang-fKsEzOL3 | 阶段 选型 | 结果 OK | 剩余2个公共UI组件(零降级)。2个composable(useVoiceIdentity/voices-theme)含多个内嵌SFC，留末批特殊处理。先记录后执行
+[2026-11-19 01:26 CST] batch 25 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | VxFooter/VxTabs零降级公共UI组件(原始无独立CSS)，编译2/2零错误
+[2026-11-19 01:27 CST] batch 25 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法186文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
