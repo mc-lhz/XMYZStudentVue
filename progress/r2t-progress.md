@@ -91,3 +91,4 @@ batch 17 committed 62ed2fe
 [2026-11-19 01:04 CST] batch 18 | VxLoading-5_b9iJ9q / TallyActivityEditPage-DFD129SB / VoicesManagePage-BtE1k-VN | 阶段 选型 | 结果 OK | 评分3/2(静态1/0/0+动画0/0/0)。先记录后执行
 [2026-11-19 01:05 CST] batch 18 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义20/0/0处+动画0，编译3/3零错误
 [2026-11-19 01:06 CST] batch 18 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法166文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
+batch 18 committed 0c5c72a
