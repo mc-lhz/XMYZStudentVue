@@ -51,3 +51,4 @@ batch 7 committed 35161f6
 [2026-11-19 00:35 CST] batch 8 | FeedbackDrawer-BX330nGh / BannerManagePage-ClGRy9K2 / CategoryPage-BU35xpIp | 阶段 选型 | 结果 OK | 评分5/4(动画3/静态0-7)。先记录后执行
 [2026-11-19 00:36 CST] batch 8 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义0/44/192+动画3/0/0，编译3/3零错误
 [2026-11-19 00:37 CST] batch 8 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法136文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
+batch 8 committed e9f04c6
