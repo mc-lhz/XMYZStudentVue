@@ -34,3 +34,4 @@ for (const path of routes) {
 }
 console.log(`\n结果: ${ok}/${routes.length} 路由无致命错误渲染成功；${totalErr} 个有问题`)
 await browser.close()
+process.exit(totalErr > 0 ? 1 : 0)
