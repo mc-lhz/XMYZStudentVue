@@ -25,3 +25,4 @@ batch 1 committed e42577f
 [2026-11-19 00:18 CST] batch 2 | DesignSystemPage-CaPC67ZG | 阶段 CLI | 结果 OK | vue_sfc_source_js，转义291行+withSlots11处(清单最复杂)
 [2026-11-19 00:19 CST] batch 2 | 三组件 | 阶段 转换 | 结果 OK | 动画降级修复6/3/11处(→Transition)，转义还原0/0/1154处，单文件编译3/3零错误
 [2026-11-19 00:19 CST] batch 2 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法118文件0错 路由34/34 像素RMS=0 动画降级0(Transition 6/4/13)。五项5/5 PASS
+batch 2 committed b26a49e
