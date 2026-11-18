@@ -76,6 +76,11 @@ s = s.replace(/import\s*\{([^}]+)\}\s*from\s*["']\.\/([\w-]+)\.js["'];?/g, (full
     mapped++
     return `import { ${names.trim()} } from "@/components/${compMatch[1]}.vue";`
   }
+  // b2) browser-*.js → 第三方 QR 库桥接 @/utils/browser（mathHelper_zb5 等导出符号）
+  if (file.startsWith('browser-')) {
+    mapped++
+    return `import { ${names.trim()} } from "@/utils/browser";`
+  }
   // c) 逐符号查符号索引，按模块分组（兼容 `A as B` 别名语法）
   const groups = {}
   for (const sym of syms) {
