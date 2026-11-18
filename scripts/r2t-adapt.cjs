@@ -114,6 +114,26 @@ s = s.replace(/&lt;([a-zA-Z/!])/g, '<$1')
      .replace(/&(?:apos|#39);/g, "'")
 unescaped = beforeEnt - entityCount(s)
 
+// ── 2.5) 动画误降级修复：<component :is="withSlots" ...> → <Transition ...> ──
+// withSlots 在 runtime 中是 Transition 的确定 re-export（非猜测映射）。
+// Wakaru 把 <Transition> 反编译成动态组件写法，运行时等价但语义退化，机械还原。
+// 仅当 :is 值恰为 withSlots 时替换；其它 :is 动态组件保持不动。
+let animFixed = 0
+s = s.replace(/<component\s+:is="withSlots"(\s[^>]*?)?(\/?)>/g, (full, attrs = '', slash = '') => {
+  animFixed++
+  return `<Transition${attrs}${slash ? ' ' + slash : ''}>`
+})
+// 移除 withSlots import（可能与其他符号同行，需从 import 列表剔除）
+if (animFixed) {
+  s = s.replace(/import\s*\{([^}]+)\}\s*from\s*["']@\/shared\/runtime["'];?/g, (full, names) => {
+    const kept = names.split(',').map((x) => x.trim()).filter((x) => x && x !== 'withSlots')
+    if (!kept.length) return ''
+    return `import { ${kept.join(', ')} } from "@/shared/runtime";`
+  })
+  // 清除空的 import 行
+  s = s.replace(/import\s*\{\s*\}\s*from\s*["'][^"']+["'];?\s*/g, '')
+}
+
 // ── 3) CSS 回填（仅当样式文件存在）──
 const cssRel = `src/styles/pages/${compName}.css`
 let cssNote = '无对应样式文件（跳过）'
@@ -133,11 +153,11 @@ if (fs.existsSync(path.join(ROOT, cssRel))) {
 const animBad = (s.match(/<component\s+:is="[^"]*withSlots/g) || []).length
 const tmplCount = (s.match(/<template[\s>]/g) || []).length
 const entLeft = (s.match(/&lt;[a-zA-Z]/g) || []).length
-if (animBad) console.error(`  ⚠ ${compName}: ${animBad} 处 withSlots 动画误降级`)
+if (animBad) console.error(`  ⚠ ${compName}: ${animBad} 处 withSlots 动画误降级残留（未修复）`)
 if (entLeft) console.error(`  ⚠ ${compName}: ${entLeft} 处转义实体残留`)
 if (tmplCount > 1) console.error(`  ⚠ ${compName}: ${tmplCount} 个 <template> 段（含嵌套则正常）`)
 if (unresolved.length) console.error(`  ⚠ ${compName}: 未映射符号 [${[...new Set(unresolved)].join(', ')}]`)
 
 fs.mkdirSync(path.dirname(dst), { recursive: true })
 fs.writeFileSync(dst, s)
-console.log(`  ✓ ${compName}: import映射 ${mapped} 处, 转义还原 ${unescaped} 处, CSS ${cssNote}, 模板段 ${tmplCount}`)
+console.log(`  ✓ ${compName}: import映射 ${mapped} 处, 转义还原 ${unescaped} 处, 动画降级修复 ${animFixed} 处, CSS ${cssNote}, 模板段 ${tmplCount}`)
