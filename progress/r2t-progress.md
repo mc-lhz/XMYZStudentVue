@@ -83,3 +83,4 @@ batch 15 committed 99604e4
 [2026-11-19 00:59 CST] batch 16 | TicketManagePage-BzkRIMii / TicketPage-Cyk7I6Py / VoicesAnswerPage-Ddl_yrdt | 阶段 选型 | 结果 OK | 评分3混合(静态2/2/0+动画0/0/3)。先记录后执行
 [2026-11-19 00:59 CST] batch 16 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义44/52/0+动画3处；发现并修复as别名导入bug(工具提交06a5b7a)，重转后3组件TODO残留=0，编译3/3零错误
 [2026-11-19 01:00 CST] batch 16 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法160文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
+batch 16 committed 782c102
