@@ -71,3 +71,4 @@ batch 12 committed 9b359e5
 [2026-11-19 00:50 CST] batch 13 | MuseumIndexPage-WGdLk3Gq / MyContributionsPage-DzgGggsY / PageFooter-BK6at51a | 阶段 选型 | 结果 OK | 评分3静态降级(1/1/1)。先记录后执行
 [2026-11-19 00:51 CST] batch 13 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义20/20/32处+动画0，编译3/3零错误
 [2026-11-19 00:52 CST] batch 13 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法151文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
+batch 13 committed 40eabd1
