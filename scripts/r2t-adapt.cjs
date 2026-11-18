@@ -119,10 +119,21 @@ unescaped = beforeEnt - entityCount(s)
 // Wakaru 把 <Transition> 反编译成动态组件写法，运行时等价但语义退化，机械还原。
 // 仅当 :is 值恰为 withSlots 时替换；其它 :is 动态组件保持不动。
 let animFixed = 0
-s = s.replace(/<component\s+:is="withSlots"(\s[^>]*?)?(\/?)>/g, (full, attrs = '', slash = '') => {
-  animFixed++
-  return `<Transition${attrs}${slash ? ' ' + slash : ''}>`
-})
+// 前置校验：仅当所有 <component :is="…"> 都是 withSlots、且开/闭标签数相等时，
+// 才能安全地把对应 </component> 也改成 </Transition>；否则不动（避免误伤真动态组件）。
+const compOpenAll = (s.match(/<component\s+:is=/g) || []).length
+const compOpenSlots = (s.match(/<component\s+:is="withSlots"/g) || []).length
+const compClose = (s.match(/<\/component>/g) || []).length
+const safeToFix = compOpenAll === compOpenSlots && compOpenSlots === compClose
+if (safeToFix && compOpenSlots) {
+  s = s.replace(/<component\s+:is="withSlots"(\s[^>]*?)?(\/?)>/g, (full, attrs = '', slash = '') => {
+    animFixed++
+    return `<Transition${attrs}${slash ? ' ' + slash : ''}>`
+  })
+  s = s.replace(/<\/component>/g, '</Transition>')
+} else if (compOpenSlots) {
+  console.error(`  ⚠ ${compName}: withSlots降级${compOpenSlots}处但开/闭标签不匹配(开${compOpenAll}/闭${compClose})，跳过自动修复，需人工`)
+}
 // 移除 withSlots import（可能与其他符号同行，需从 import 列表剔除）
 if (animFixed) {
   s = s.replace(/import\s*\{([^}]+)\}\s*from\s*["']@\/shared\/runtime["'];?/g, (full, names) => {
