@@ -40,3 +40,6 @@ batch 4 committed 225c113
 [2026-11-19 00:27 CST] batch 5 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义48/24/24+动画14/6/4，编译3/3零错误
 [2026-11-19 00:28 CST] batch 5 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法127文件0错 路由34/34 像素RMS=0 动画降级0(Transition 14/6/4)。五项5/5 PASS
 batch 5 committed 1af7a60
+[2026-11-19 00:29 CST] batch 6 | RatingContributionsPage-B2jOecRJ / GradePage-BbPP7xQB / QQMusicManagePage-BvEVvNXb | 阶段 选型 | 结果 OK | 评分7/6混合降级(静态1-3+动画2-3)。先记录后执行
+[2026-11-19 00:30 CST] batch 6 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义24/116/84+动画3/2/2，编译3/3零错误
+[2026-11-19 00:31 CST] batch 6 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法130文件0错 路由34/34 像素RMS=0 动画降级0(Transition 2/3/2)。五项5/5 PASS
