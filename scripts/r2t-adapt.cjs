@@ -25,20 +25,21 @@ const ROOT = path.resolve(__dirname, '..')
 
 // ── 构建符号索引：导出名 → 模块路径 ──
 const symbolIndex = {}
-function indexExports(file, alias) {
+function indexExports(file, modPath) {
   let txt
   try { txt = fs.readFileSync(file, 'utf8') } catch (e) { return }
-  // export { a as b, c, ... }
+  // export { a as b, c, ... } —— 同时登记原名与别名作为 key，值始终是模块路径 modPath
   for (const m of txt.matchAll(/export\s*\{([^}]+)\}/g)) {
     for (const item of m[1].split(',')) {
-      const parts = item.trim().split(/\s+as\s+/)
-      const exportName = (parts[1] || parts[0] || '').trim()
-      if (/^[A-Za-z_$][\w$]*$/.test(exportName)) symbolIndex[exportName] = alias
+      const parts = item.trim().split(/\s+as\s+/).map((x) => (x || '').trim())
+      const orig = parts[0], expAlias = parts[1]
+      if (/^[A-Za-z_$][\w$]*$/.test(orig)) symbolIndex[orig] = modPath
+      if (expAlias && /^[A-Za-z_$][\w$]*$/.test(expAlias)) symbolIndex[expAlias] = modPath
     }
   }
   // export function/const/let/class foo
   for (const m of txt.matchAll(/export\s+(?:async\s+)?(?:function|const|let|class)\s+([A-Za-z_$][\w$]*)/g)) {
-    symbolIndex[m[1]] = alias
+    symbolIndex[m[1]] = modPath
   }
 }
 for (const dir of ['api', 'composables', 'store', 'shared']) {
@@ -75,10 +76,13 @@ s = s.replace(/import\s*\{([^}]+)\}\s*from\s*["']\.\/([\w-]+)\.js["'];?/g, (full
     mapped++
     return `import { ${names.trim()} } from "@/components/${compMatch[1]}.vue";`
   }
-  // c) 逐符号查符号索引，按模块分组
+  // c) 逐符号查符号索引，按模块分组（兼容 `A as B` 别名语法）
   const groups = {}
   for (const sym of syms) {
-    const mod = symbolIndex[sym]
+    // 查索引时原名与别名都试（源文件可能只导出原名，骨架 import 时另起别名）
+    const aliasM = sym.match(/^([A-Za-z_$][\w$]*)\s+as\s+([A-Za-z_$][\w$]*)$/)
+    let mod = symbolIndex[sym]
+    if (!mod && aliasM) mod = symbolIndex[aliasM[1]] || symbolIndex[aliasM[2]]
     if (mod) (groups[mod] ||= []).push(sym)
     else unresolved.push(sym)
   }
