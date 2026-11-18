@@ -39,3 +39,4 @@ batch 4 committed 225c113
 [2026-11-19 00:26 CST] batch 5 | DormManagePage-C3ncVEQm / MessageManagePage-CzHBToWV / RatingCollectionsPage-DyQup4BG | 阶段 选型 | 结果 OK | 评分7动画降级高发(动画14/6/4)。先记录后执行
 [2026-11-19 00:27 CST] batch 5 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义48/24/24+动画14/6/4，编译3/3零错误
 [2026-11-19 00:28 CST] batch 5 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法127文件0错 路由34/34 像素RMS=0 动画降级0(Transition 14/6/4)。五项5/5 PASS
+batch 5 committed 1af7a60
