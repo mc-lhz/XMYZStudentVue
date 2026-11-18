@@ -63,3 +63,4 @@ batch 10 committed 7fe18ff
 [2026-11-19 00:44 CST] batch 11 | CollectionDetailPage-B1MhHCDA / CommunityPage-AcOc2hqy / CommunitySearchPage-Bt5X32By | 阶段 选型 | 结果 OK | 评分3静态降级为主(静态2/2/2)。先记录后执行
 [2026-11-19 00:45 CST] batch 11 | 三组件 | 阶段 CLI+转换+编译 | 结果 OK | 降级修复转义52/48/48处+动画0，编译3/3零错误
 [2026-11-19 00:46 CST] batch 11 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法145文件0错 路由34/34 像素RMS=0 动画降级0。五项5/5 PASS
+batch 11 committed 6eeaefe
