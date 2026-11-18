@@ -101,17 +101,18 @@ if (runtimeSyms.length) {
   s = `import { ${uniq} } from "@/shared/runtime";\n` + s
 }
 
-// ── 2) 静态提升转义还原（仅 template 段）──
+// ── 2) 静态提升转义还原 ──
+// 先按 template 段处理，再全局兜底：Wakaru 的嵌套 <template> 会让非贪婪正则
+// 在第一处 </template> 截断，导致后续段落内的静态 SVG 仍被转义（PageHeader 曾漏 9 处）。
+// 兜底只还原「&lt; 后跟标签字符」的形态，避免误伤 script 里的普通数据字符串。
 let unescaped = 0
-const tplRe = /(<template[^>]*>)([\s\S]*?)(<\/template>)/g
-s = s.replace(tplRe, (full, open, body, close) => {
-  const before = body
-  body = body.replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
-  // &amp; 最后解，避免二次解码 &amp;lt; → <
-  if (before !== body) unescaped += (before.match(/&(?:lt|gt|quot|#39|apos);/g) || []).length
-  return open + body + close
-})
+const entityCount = (t) => (t.match(/&(?:lt|gt|quot|#39|apos);/g) || []).length
+const beforeEnt = entityCount(s)
+s = s.replace(/&lt;([a-zA-Z/!])/g, '<$1')
+     .replace(/&gt;/g, '>')
+     .replace(/&quot;/g, '"')
+     .replace(/&(?:apos|#39);/g, "'")
+unescaped = beforeEnt - entityCount(s)
 
 // ── 3) CSS 回填（仅当样式文件存在）──
 const cssRel = `src/styles/pages/${compName}.css`
