@@ -1,0 +1,78 @@
+﻿组件,风险,评分,模板行数,静态提升降级,v-model,v-for,v-if,插槽,Transition,动画误降级,真动态组件,残留render,有style,风险原因
+AdminActivityDetailPage-BCWS0ItI,高,6,279,1,16,4,20,1,1,0,0,0,否,静态提升降级×1; 动画Transition×1; 插槽×1; 密集v-model×16
+AdminTicketReviewPage-BtJ0fmnA,低,0,118,0,2,3,11,0,0,0,0,0,否,结构清晰
+AdminVerifyPage-BoopLU4m,低,0,134,0,1,1,16,0,0,0,0,0,否,结构清晰
+BannerManagePage-ClGRy9K2,高,4,182,2,7,1,15,0,0,0,0,0,否,静态提升降级×2; 密集v-model×7
+CampaignManagePage-CIstESeP,高,7,287,1,19,7,22,4,0,4,0,0,否,静态提升降级×1; 动画误降级为组件×4; 插槽×4; 密集v-model×19
+CampaignResultsPage-BC-uSo4Y,高,3,142,0,0,3,17,2,0,2,0,0,否,动画误降级为组件×2; 插槽×2
+CampaignReviewPage-DIC-1GaW,高,3,124,0,0,2,13,3,0,3,0,0,否,动画误降级为组件×3; 插槽×3
+CampaignSubmissionPage-H7M00izd,高,7,330,2,9,7,30,4,0,4,0,0,否,静态提升降级×2; 动画误降级为组件×4; 插槽×4; 密集v-model×9
+CampaignVotingPage-BZC-K1eF,高,6,172,1,2,5,20,1,0,1,0,0,否,静态提升降级×1; 动画误降级为组件×1; 插槽×1
+CampusManagePage-CCFD6xvZ,高,7,214,1,4,2,15,3,0,3,0,0,否,静态提升降级×1; 动画误降级为组件×3; 插槽×3; 密集v-model×4
+CategoryPage-BU35xpIp,高,4,112,7,0,3,19,1,0,0,0,0,否,静态提升降级×7; 插槽×1
+CollectionDetailPage-B1MhHCDA,高,3,99,2,0,4,12,0,0,0,0,0,否,静态提升降级×2
+CommunityPage-AcOc2hqy,高,3,230,2,0,10,29,0,0,0,0,0,否,静态提升降级×2
+CommunitySearchPage-Bt5X32By,高,3,82,2,1,3,9,0,0,0,0,0,否,静态提升降级×2
+DebateAdminPage-BvQxa_lk,中,1,220,0,10,6,13,0,0,0,0,0,否,密集v-model×10
+DesignSystemPage-CaPC67ZG,高,8,683,14,6,14,15,13,2,11,0,0,否,静态提升降级×14; 动画Transition×2; 动画误降级为组件×11; 插槽×13; 密集v-model×6
+DormManagePage-C3ncVEQm,高,7,334,2,9,5,30,14,0,14,0,0,否,静态提升降级×2; 动画误降级为组件×14; 插槽×14; 密集v-model×9
+FeedbackDrawer-BX330nGh,高,5,311,0,6,1,24,4,1,3,0,0,否,动画Transition×1; 动画误降级为组件×3; 插槽×4; 密集v-model×6
+GradeExamDetailPage-DHgL2_mY,低,0,110,0,0,1,3,0,0,0,0,0,否,结构清晰
+GradePage-BbPP7xQB,高,6,125,3,2,1,10,2,0,2,0,0,否,静态提升降级×3; 动画误降级为组件×2; 插槽×2
+MessageManagePage-CzHBToWV,高,7,280,1,12,6,26,6,0,6,0,0,否,静态提升降级×1; 动画误降级为组件×6; 插槽×6; 密集v-model×12
+MessagesPage-BIpOxa43,高,4,134,0,0,2,17,4,1,3,0,0,否,动画Transition×1; 动画误降级为组件×3; 插槽×4
+MinorSectionPage-CaGZwHME,高,3,46,1,0,1,7,0,0,0,0,0,否,静态提升降级×1
+MomentManagePage-ijWH0SJq,高,3,190,1,2,3,26,0,0,0,0,0,否,静态提升降级×1
+MuseumEventContentPage-zrdd4BKv,高,4,221,2,9,8,23,0,0,0,0,0,否,静态提升降级×2; 密集v-model×9
+MuseumEventEditPage-CFVVmsbA,高,4,91,1,6,1,6,0,0,0,0,0,否,静态提升降级×1; 密集v-model×6
+MuseumEventsPage-Czhbu_BO,高,3,149,3,2,3,16,0,0,0,0,0,否,静态提升降级×3
+MuseumIndexPage-WGdLk3Gq,高,3,45,1,0,1,3,0,0,0,0,0,否,静态提升降级×1
+MuseumTagsPage-aLAnppzC,中,1,125,0,4,2,8,0,0,0,0,0,否,密集v-model×4
+MusicDownloadPage-BtuHNt6X,低,0,30,0,1,0,1,0,0,0,0,0,否,结构清晰
+MusicPlayer-D-g6rRZK,高,3,83,0,0,0,10,3,0,3,0,0,否,动画误降级为组件×3; 插槽×3
+MyContributionsPage-DzgGggsY,高,3,111,1,0,4,23,0,0,0,0,0,否,静态提升降级×1
+MyTicketsPage-DRUwk3BB,低,0,64,0,0,1,5,0,0,0,0,0,否,结构清晰
+NotFoundPage-CmMFNuM7,低,0,11,0,0,0,0,0,0,0,0,0,否,结构清晰
+PageBreadcrumb-BfFUydNi,中,1,13,0,0,1,3,1,0,0,0,0,否,插槽×1
+PageFooter-BK6at51a,高,3,3,1,0,0,0,0,0,0,0,0,否,静态提升降级×1
+PageHeader-BWL8GUHB,中,1,43,0,0,1,6,4,0,0,0,0,否,插槽×4
+ProfilePage-zNPfiNzc,高,3,70,0,0,0,8,2,0,2,0,0,否,动画误降级为组件×2; 插槽×2
+QQBindCallbackPage-B5Vqxyxu,低,0,8,0,0,0,0,0,0,0,0,0,否,结构清晰
+QQBindPage-CsLJxUxf,中,1,53,0,4,0,7,0,0,0,0,0,否,密集v-model×4
+QQCallbackPage-DWqt-H_w,低,0,8,0,0,0,0,0,0,0,0,0,否,结构清晰
+QQMusicManagePage-BvEVvNXb,高,6,113,3,0,0,14,2,0,2,0,0,否,静态提升降级×3; 动画误降级为组件×2; 插槽×2
+RatingCategoriesPage-DiurIUh_,高,4,203,0,3,2,19,6,0,4,0,0,否,动画误降级为组件×4; 插槽×6; 密集v-model×3
+RatingCollectionDetailPage-Cp3atiBr,高,3,192,0,2,3,21,6,0,6,0,0,否,动画误降级为组件×6; 插槽×6
+RatingCollectionsPage-DyQup4BG,高,7,168,1,3,1,14,4,0,4,0,0,否,静态提升降级×1; 动画误降级为组件×4; 插槽×4; 密集v-model×3
+RatingContributionsPage-B2jOecRJ,高,7,211,1,3,2,32,3,0,3,0,0,否,静态提升降级×1; 动画误降级为组件×3; 插槽×3; 密集v-model×3
+RatingDetailPage-zkU8rz6t,高,3,70,0,0,0,9,1,0,1,0,0,否,动画误降级为组件×1; 插槽×1
+RatingItemDetailPage-DgA5eFAm,高,3,173,0,0,3,21,4,0,2,0,0,否,动画误降级为组件×2; 插槽×4
+RatingItemsListPage-C7Nh9hRX,高,4,193,0,3,2,16,4,0,4,0,0,否,动画误降级为组件×4; 插槽×4; 密集v-model×3
+RatingItemsPage-wQzbgvsI,高,3,85,1,0,4,7,0,0,0,0,0,否,静态提升降级×1
+RatingMajorSectionsPage-DDqz7HId,高,6,161,1,2,1,14,4,0,4,0,0,否,静态提升降级×1; 动画误降级为组件×4; 插槽×4
+RatingMinorSectionsPage-DoADp270,高,6,166,1,2,1,15,4,0,4,0,0,否,静态提升降级×1; 动画误降级为组件×4; 插槽×4
+RatingSchoolsPage-F_7no0Qr,高,6,162,2,1,1,11,4,0,4,0,0,否,静态提升降级×2; 动画误降级为组件×4; 插槽×4
+RatingStatisticsPage-CwAlkmsJ,低,0,122,0,2,3,10,0,0,0,0,0,否,结构清晰
+RingtonePage-DMJmC_vj,高,3,55,2,0,2,6,0,0,0,0,0,否,静态提升降级×2
+ScreenPage-D-8ErF3w,高,3,57,1,0,5,6,0,0,0,0,0,否,静态提升降级×1
+TallyActivitiesPage-Ck1JhJya,低,0,106,0,1,1,5,0,0,0,0,0,否,结构清晰
+TallyActivityEditPage-DFD129SB,中,2,144,0,4,1,6,1,0,0,0,0,否,插槽×1; 密集v-model×4
+TallyControlPage-CBBTMqC8,中,1,77,0,1,2,6,1,0,0,0,0,否,插槽×1
+TicketDetailPage-CT_rzMiP,高,3,172,0,2,2,22,4,0,4,0,0,否,动画误降级为组件×4; 插槽×4
+TicketManagePage-BzkRIMii,高,3,102,2,0,1,12,0,0,0,0,0,否,静态提升降级×2
+TicketPage-Cyk7I6Py,高,3,70,2,0,2,10,0,0,0,0,0,否,静态提升降级×2
+VoicesAnswerPage-Ddl_yrdt,高,3,80,0,0,3,14,3,0,3,0,0,否,动画误降级为组件×3; 插槽×3
+VoicesAskPage-B00XFXVK,高,3,81,0,1,2,11,3,0,2,0,0,否,动画误降级为组件×2; 插槽×3
+VoicesHomePage-DHCOephc,高,3,110,0,0,1,9,2,0,1,0,0,否,动画误降级为组件×1; 插槽×2
+VoicesManagePage-BtE1k-VN,中,2,224,0,6,5,14,4,0,0,0,0,否,插槽×4; 密集v-model×6
+VoicesMinePage-_C7Ryi_D,低,0,67,0,1,5,13,0,0,0,0,0,否,结构清晰
+VoicesQuestionDetailPage-Dl5Lc0xe,高,3,103,0,1,1,17,1,0,1,0,0,否,动画误降级为组件×1; 插槽×1
+VoteDisplayPage-CKs9gANE,中,1,192,0,11,4,15,0,0,0,0,0,否,密集v-model×11
+VotePage-CPzz36Ky,中,1,81,0,4,2,10,0,0,0,0,0,否,密集v-model×4
+VoteScreenPage-B-LWpR1x,低,0,47,0,0,0,11,0,0,0,0,0,否,结构清晰
+VxFooter-DKxE7um7,低,0,3,0,0,0,0,0,0,0,0,0,否,结构清晰
+VxLoading-5_b9iJ9q,高,3,8,1,0,0,0,0,0,0,0,0,否,静态提升降级×1
+VxTabs.vue_vue_type_script_setup_true_lang-fKsEzOL3,低,0,8,0,0,1,0,0,0,0,0,0,否,结构清晰
+WallPage-CKvPPzSX,低,0,15,0,0,0,0,0,0,0,0,0,否,结构清晰
+useVoiceIdentity-CU57DzMk,低,0,24,0,0,0,4,0,0,0,0,0,否,结构清晰
+voices-theme-B9KdZorS,低,0,14,0,0,0,2,0,0,0,0,0,否,结构清晰

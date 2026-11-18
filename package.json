@@ -1,0 +1,22 @@
+{
+  "name": "xmyz-student-community",
+  "version": "2.0.0",
+  "private": true,
+  "description": "厦门一中学生社区前端 —— 由 Vite 编译产物逆向还原的开发级 Vue 3 工程",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "pinia": "^2.3.0",
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  }
+}
