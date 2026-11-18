@@ -1,15 +1,15 @@
 /**
- * r2t-adapt.cjs — 把 Wakaru .vue 骨架适配为项目可运行组件（第0批固化模板）
+ * r2t-adapt.cjs — 把 Wakaru .vue 骨架适配为项目可运行组件
  *
  * 用法: node scripts/r2t-adapt.cjs <骨架.vue> <输出.vue> <组件名>
  *
  * 做三件事（结构可用性，不碰模板语义）：
- *   1) import 路径映射：hash 文件名 → 项目模块别名
- *      - ./PageHeader-xxx.js  → @/components/PageHeader.vue
- *      - ./ticket-xxx.js      → @/api/ticket
- *      - ./index-xxx.js       → @/shared/runtime（符号名 applyDirectives→withDirectives 等）
- *   2) CSS 回填：<style scoped src="@/styles/pages/<组件名>.css">
- *   3) 降级项检测：转义实体 / withSlots 动画误降级 → 报告到 stderr（不自动改，交人工/第1批）
+ *   1) import 路径映射（通用符号索引）：
+ *      - index-xxx.js       → @/shared/runtime（applyDirectives→withDirectives 别名修正）
+ *      - <Component>-xxx.js → @/components/<Component>.vue
+ *      - 其余 hash 文件      → 逐符号在 src/{api,composables,store,shared} 查导出模块
+ *   2) 静态提升转义还原：<template> 段内 &lt;/&gt;/&quot; 等实体还原为真实 SVG/节点
+ *   3) CSS 回填：<style scoped src="@/styles/pages/<组件名>.css">（仅当样式文件存在）
  *
  * 不做：变量名语义化（骨架保留 refValN 等，符合"推断项标注"原则）
  */
@@ -21,66 +21,122 @@ if (!src || !dst || !compName) {
   console.error('用法: node r2t-adapt.cjs <骨架.vue> <输出.vue> <组件名>')
   process.exit(2)
 }
+const ROOT = path.resolve(__dirname, '..')
+
+// ── 构建符号索引：导出名 → 模块路径 ──
+const symbolIndex = {}
+function indexExports(file, alias) {
+  let txt
+  try { txt = fs.readFileSync(file, 'utf8') } catch (e) { return }
+  // export { a as b, c, ... }
+  for (const m of txt.matchAll(/export\s*\{([^}]+)\}/g)) {
+    for (const item of m[1].split(',')) {
+      const parts = item.trim().split(/\s+as\s+/)
+      const exportName = (parts[1] || parts[0] || '').trim()
+      if (/^[A-Za-z_$][\w$]*$/.test(exportName)) symbolIndex[exportName] = alias
+    }
+  }
+  // export function/const/let/class foo
+  for (const m of txt.matchAll(/export\s+(?:async\s+)?(?:function|const|let|class)\s+([A-Za-z_$][\w$]*)/g)) {
+    symbolIndex[m[1]] = alias
+  }
+}
+for (const dir of ['api', 'composables', 'store', 'shared']) {
+  const d = path.join(ROOT, 'src', dir)
+  if (!fs.existsSync(d)) continue
+  for (const f of fs.readdirSync(d)) {
+    if (!f.endsWith('.js') || f === 'browser.js') continue
+    indexExports(path.join(d, f), `@/${dir}/${f.replace(/\.js$/, '')}`)
+  }
+}
+// runtime 的显式导出（最低优先级，仅当别处查不到）
+indexExports(path.join(ROOT, 'src/shared/runtime.js'), '@/shared/runtime')
 
 let s = fs.readFileSync(src, 'utf8')
 
-// ── 1) import 路径映射 ──
-const componentNames = ['PageHeader', 'PageFooter', 'PageBreadcrumb', 'ToastContainer', 'VxTabs', 'VxLoading', 'FeedbackDrawer', 'PrivacyPolicyModal', 'LoginModal', 'MusicPlayer', 'VxFooter']
-const apiBundles = {
-  ticket: ['reviewAdminTicketActivities', 'reviewAdminTicketTickets', 'batchReviewAdminTicketTickets', 'exportAdminTicketActivity', 'getAdminTicketActivitiesById', 'verifyAdminTicket', 'useAdminTicketVerify'],
-  campaign: ['getCampaigns', 'getCampaign', 'createCampaign', 'updateCampaign', 'deleteCampaign'],
-  user: ['useUserStore', 'login', 'logout', 'getUserInfo'],
-}
+// ── 1) import 映射 ──
+const componentNames = new Set(['PageHeader','PageFooter','PageBreadcrumb','ToastContainer',
+  'VxTabs','VxLoading','VxFooter','FeedbackDrawer','PrivacyPolicyModal','LoginModal',
+  'MusicPlayer','VxHeader','VxMenu','AppHeader','AppFooter'])
+const RUNTIME_ALIAS = { applyDirectives: 'withDirectives' }
+let mapped = 0, unresolved = []
 
-let mapped = 0
 s = s.replace(/import\s*\{([^}]+)\}\s*from\s*["']\.\/([\w-]+)\.js["'];?/g, (full, names, file) => {
   const syms = names.split(',').map((x) => x.trim()).filter(Boolean)
-  // 组件 import
-  const compMatch = file.match(/^([A-Za-z]+)-/)
-  if (compMatch && componentNames.includes(compMatch[1])) {
-    mapped++
-    return `import { ${names.trim()} } from "@/components/${compMatch[1]}.vue";`
-  }
-  // index runtime bundle
+  // a) index runtime bundle
   if (file.startsWith('index-')) {
-    const fixed = syms.map((n) => (n === 'applyDirectives' ? 'withDirectives' : n)).join(', ')
+    const fixed = syms.map((n) => RUNTIME_ALIAS[n] || n).join(', ')
     mapped++
     return `import { ${fixed} } from "@/shared/runtime";`
   }
-  // api bundle：按符号归属推断模块
-  let apiMod = null
-  for (const [mod, syms2] of Object.entries(apiBundles)) {
-    if (syms.some((n) => syms2.includes(n))) { apiMod = mod; break }
+  // b) 组件 import
+  const compMatch = file.match(/^([A-Za-z]+)-/)
+  if (compMatch && componentNames.has(compMatch[1])) {
+    mapped++
+    return `import { ${names.trim()} } from "@/components/${compMatch[1]}.vue";`
   }
-  if (apiMod) { mapped++; return `import { ${names.trim()} } from "@/api/${apiMod}";` }
-  // 兜底：保留但标 TODO
-  return `/* TODO r2t: 未映射 import */ ${full}`
+  // c) 逐符号查符号索引，按模块分组
+  const groups = {}
+  for (const sym of syms) {
+    const mod = symbolIndex[sym]
+    if (mod) (groups[mod] ||= []).push(sym)
+    else unresolved.push(sym)
+  }
+  const keys = Object.keys(groups)
+  if (keys.length) {
+    mapped++
+    return keys.map((mod) => `import { ${groups[mod].join(', ')} } from "${mod}";`).join('\n')
+  }
+  return `/* TODO r2t: 未映射 import ${names.trim()} from ${file} */`
 })
 
-// 合并重复的 @/shared/runtime import（骨架每个符号一行）
-const runtimeImports = []
-s = s.replace(/^import \{ ([^}]+) \} from "@\/shared\/runtime";$/gm, (_, names) => {
-  runtimeImports.push(...names.split(',').map((x) => x.trim()))
+// 合并重复的 @/shared/runtime import
+const runtimeSyms = []
+s = s.replace(/^\s*import \{ ([^}]+) \} from "@\/shared\/runtime";\s*$/gm, (_, names) => {
+  runtimeSyms.push(...names.split(',').map((x) => x.trim()))
   return ''
 })
-if (runtimeImports.length) {
-  const uniq = [...new Set(runtimeImports)].join(', ')
+if (runtimeSyms.length) {
+  const uniq = [...new Set(runtimeSyms)].join(', ')
   s = `import { ${uniq} } from "@/shared/runtime";\n` + s
 }
 
-// ── 2) CSS 回填 ──
-const cssPath = `@/styles/pages/${compName}.css`
-const styleTag = `\n<style scoped src="${cssPath}"></style>\n`
-if (!/<style/.test(s)) s = s.trimEnd() + '\n' + styleTag
+// ── 2) 静态提升转义还原（仅 template 段）──
+let unescaped = 0
+const tplRe = /(<template[^>]*>)([\s\S]*?)(<\/template>)/g
+s = s.replace(tplRe, (full, open, body, close) => {
+  const before = body
+  body = body.replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+  // &amp; 最后解，避免二次解码 &amp;lt; → <
+  if (before !== body) unescaped += (before.match(/&(?:lt|gt|quot|#39|apos);/g) || []).length
+  return open + body + close
+})
 
-// ── 3) 降级检测（报告，不自动改）──
-const escaped = (s.match(/&lt;[a-zA-Z<]/g) || []).length
+// ── 3) CSS 回填（仅当样式文件存在）──
+const cssRel = `src/styles/pages/${compName}.css`
+let cssNote = '无对应样式文件（跳过）'
+if (fs.existsSync(path.join(ROOT, cssRel))) {
+  const styleTag = `\n<style scoped src="@/styles/pages/${compName}.css"></style>\n`
+  if (!/<style/.test(s)) { s = s.trimEnd() + '\n' + styleTag; cssNote = `@/styles/pages/${compName}.css` }
+} else {
+  // 公共组件可能在 styles/components 或内联，检查备用路径
+  const alt = `src/styles/${compName}.css`
+  if (fs.existsSync(path.join(ROOT, alt))) {
+    const styleTag = `\n<style scoped src="@/styles/${compName}.css"></style>\n`
+    if (!/<style/.test(s)) { s = s.trimEnd() + '\n' + styleTag; cssNote = `@/styles/${compName}.css` }
+  }
+}
+
+// ── 4) 降级检测（报告）──
 const animBad = (s.match(/<component\s+:is="[^"]*withSlots/g) || []).length
 const tmplCount = (s.match(/<template[\s>]/g) || []).length
-if (escaped) console.error(`  ⚠ ${compName}: ${escaped} 处静态提升转义实体（需人工改回真实节点）`)
-if (animBad) console.error(`  ⚠ ${compName}: ${animBad} 处 withSlots 动画误降级（需改回 <Transition>）`)
-if (tmplCount > 1) console.error(`  ⚠ ${compName}: ${tmplCount} 个 <template> 段（Wakaru 畸形输出，需检查配对）`)
+const entLeft = (s.match(/&lt;[a-zA-Z]/g) || []).length
+if (animBad) console.error(`  ⚠ ${compName}: ${animBad} 处 withSlots 动画误降级`)
+if (entLeft) console.error(`  ⚠ ${compName}: ${entLeft} 处转义实体残留`)
+if (tmplCount > 1) console.error(`  ⚠ ${compName}: ${tmplCount} 个 <template> 段（含嵌套则正常）`)
+if (unresolved.length) console.error(`  ⚠ ${compName}: 未映射符号 [${[...new Set(unresolved)].join(', ')}]`)
 
 fs.mkdirSync(path.dirname(dst), { recursive: true })
 fs.writeFileSync(dst, s)
-console.log(`  ✓ ${compName}: import映射 ${mapped} 处, CSS回填 ${cssPath}, 模板段 ${tmplCount}`)
+console.log(`  ✓ ${compName}: import映射 ${mapped} 处, 转义还原 ${unescaped} 处, CSS ${cssNote}, 模板段 ${tmplCount}`)
