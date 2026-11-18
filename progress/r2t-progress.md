@@ -1,0 +1,17 @@
+# Render→Template 重构 · 断点进度日志
+
+> 只追加不改写。末尾状态行三选一：batch N in-progress / batch N committed <sha> / batch N FAILED <原因>
+> 统计口径固定：highrisk_union=50 / degraded_static=34 / degraded_anim=30 / degraded_style=77；34+30=64>50 因 14 个组件兼具两类降级，并集为 50。
+
+[2026-11-19 00:11 CST] batch 0 | 组件 AdminTicketReviewPage | 阶段 提交 | 结果 OK | 第0批已提交 3f3e7dc，五项验证5/5 PASS，断点由此接续
+[2026-11-19 00:12 CST] batch 0 | 脚本 | 阶段 验收 | 结果 OK | 修复 r2t-verify.sh 第5项动画复核路径：原检查 src/views/（原始render源码，恒无降级→假阳性），改为优先检查产物 src/r2t/；判定逻辑未改，单独提交
+batch 0 committed 3f3e7dc
+
+[2026-11-19 00:13 CST] batch 1 | 组件 PageHeader-BWL8GUHB / VoteDisplayPage-CKs9gANE / AdminActivityDetailPage-BCWS0ItI | 阶段 选型 | 结果 OK | 三模式互补：①无Transition公共组件基线(被引用最多/降级0/评分1) ②v-model双向绑定(v-model×11/降级0) ③静态提升+Transition+slot(静态1+动画T1+插槽1，用户锁定)。写入理由后再执行
+[2026-11-19 00:13 CST] batch 1 | 三组件 | 阶段 CLI | 结果 in-progress | 串行逐个反编译，绝对路径原地，独立输出目录
+
+[2026-11-19 00:13 CST] batch 1 | PageHeader-BWL8GUHB | 阶段 CLI | 结果 OK | status=vue_sfc_source_js，sidecar产出，无warning
+[2026-11-19 00:13 CST] batch 1 | VoteDisplayPage-CKs9gANE | 阶段 CLI | 结果 OK | status=vue_sfc_source_js，sidecar产出，无warning
+[2026-11-19 00:13 CST] batch 1 | AdminActivityDetailPage-BCWS0ItI | 阶段 CLI | 结果 OK | status=vue_sfc_source_js，sidecar产出，无warning
+[2026-11-19 00:14 CST] batch 1 | 三组件 | 阶段 转换 | 结果 OK | import映射5/15/23处，转义还原36/0/24处，CSS回填3/3，单文件编译3/3零错误
+[2026-11-19 00:15 CST] batch 1 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法115文件0错 路由34/34 像素RMS=0 动画复核降级0(Transition=1,v-model=11全保留)。五项5/5 PASS
