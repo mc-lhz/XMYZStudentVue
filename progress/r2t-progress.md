@@ -16,3 +16,12 @@ batch 0 committed 3f3e7dc
 [2026-11-19 00:14 CST] batch 1 | 三组件 | 阶段 转换 | 结果 OK | import映射5/15/23处，转义还原36/0/24处，CSS回填3/3，单文件编译3/3零错误
 [2026-11-19 00:15 CST] batch 1 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法115文件0错 路由34/34 像素RMS=0 动画复核降级0(Transition=1,v-model=11全保留)。五项5/5 PASS
 batch 1 committed e42577f
+
+[2026-11-19 00:16 CST] batch 2 | 组件 RatingCollectionDetailPage-Cp3atiBr / MessagesPage-BIpOxa43 / DesignSystemPage-CaPC67ZG | 阶段 选型 | 结果 OK | 覆盖未触及模式：①withSlots动画误降级(动画6/评分3) ②Transition+slot透传(T1/插槽4) ③清单最复杂组合降级(静态14+动画11+插槽13+T2/评分8)。先记录后执行
+[2026-11-19 00:16 CST] batch 2 | 三组件 | 阶段 CLI | 结果 in-progress | 串行绝对路径原地反编译
+
+[2026-11-19 00:18 CST] batch 2 | RatingCollectionDetailPage-Cp3atiBr | 阶段 CLI | 结果 OK | vue_sfc_source_js，withSlots降级6处
+[2026-11-19 00:18 CST] batch 2 | MessagesPage-BIpOxa43 | 阶段 CLI | 结果 OK | vue_sfc_source_js，withSlots降级3处
+[2026-11-19 00:18 CST] batch 2 | DesignSystemPage-CaPC67ZG | 阶段 CLI | 结果 OK | vue_sfc_source_js，转义291行+withSlots11处(清单最复杂)
+[2026-11-19 00:19 CST] batch 2 | 三组件 | 阶段 转换 | 结果 OK | 动画降级修复6/3/11处(→Transition)，转义还原0/0/1154处，单文件编译3/3零错误
+[2026-11-19 00:19 CST] batch 2 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法118文件0错 路由34/34 像素RMS=0 动画降级0(Transition 6/4/13)。五项5/5 PASS
