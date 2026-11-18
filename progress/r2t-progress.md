@@ -15,3 +15,4 @@ batch 0 committed 3f3e7dc
 [2026-11-19 00:13 CST] batch 1 | AdminActivityDetailPage-BCWS0ItI | 阶段 CLI | 结果 OK | status=vue_sfc_source_js，sidecar产出，无warning
 [2026-11-19 00:14 CST] batch 1 | 三组件 | 阶段 转换 | 结果 OK | import映射5/15/23处，转义还原36/0/24处，CSS回填3/3，单文件编译3/3零错误
 [2026-11-19 00:15 CST] batch 1 | 三组件 | 阶段 验收 | 结果 OK | build✅ 语法115文件0错 路由34/34 像素RMS=0 动画复核降级0(Transition=1,v-model=11全保留)。五项5/5 PASS
+batch 1 committed e42577f
