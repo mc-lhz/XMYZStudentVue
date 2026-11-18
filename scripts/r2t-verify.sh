@@ -137,7 +137,9 @@ PY
 # ── 5) 动画复核 ──
 echo "── [5/5] 动画复核 ──"
 if [ -n "$COMP" ]; then
-  TARGET="src/views/$COMP.vue"
+  # 优先检查转换产物 src/r2t/；回退到原始源码（第0批：此处曾误指向 src/views 导致假阳性）
+  TARGET="src/r2t/$COMP.vue"
+  [ -f "$TARGET" ] || TARGET="src/views/$COMP.vue"
   [ -f "$TARGET" ] || TARGET="src/components/$COMP.vue"
   if [ -f "$TARGET" ]; then
     python3 - "$TARGET" <<'PY'
