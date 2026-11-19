@@ -216,4 +216,224 @@ onMounted(zz0);
   </div>
 </template>
 
-<style scoped src="@/styles/pages/VotePage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/VotePage-5RJ3jrGu.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.vote-container {
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 20px 16px 40px;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    PingFang SC,
+    Microsoft YaHei,
+    sans-serif;
+}
+.loading-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 120px 20px 40px;
+  color: #6b7280;
+}
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin-e99d93ad .8s linear infinite;
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes spin-e99d93ad {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.loading-text {
+  font-size: 14px;
+  letter-spacing: .02em;
+}
+.state {
+  max-width: 480px;
+  margin: 80px auto;
+  text-align: center;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #0000000d;
+}
+.state h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+.state.warn {
+  color: #d97706;
+}
+.state.error {
+  color: #dc2626;
+}
+.state.success {
+  color: #059669;
+}
+.state .sub {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 8px 0;
+}
+.state .hint {
+  color: #9ca3af;
+  font-size: 13px;
+  margin-top: 16px;
+}
+.vote-form {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.header {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px #0000000d;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.topic {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #111827;
+}
+.timer {
+  font-size: 13px;
+  color: #6b7280;
+  font-variant-numeric: tabular-nums;
+}
+.timer.urgent {
+  color: #dc2626;
+  font-weight: 600;
+}
+.section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px #0000000d;
+}
+.section h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 14px;
+  color: #374151;
+}
+.side-pick {
+  display: flex;
+  gap: 12px;
+}
+.side-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all .15s;
+  position: relative;
+}
+.side-card input {
+  position: absolute;
+  opacity: 0;
+}
+.side-card.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+.side-tag {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+.side-card.active .side-tag {
+  color: #2563eb;
+}
+.side-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  text-align: center;
+}
+.debater-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.debater-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all .15s;
+  position: relative;
+}
+.debater-card input {
+  position: absolute;
+  opacity: 0;
+}
+.debater-card.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+.debater-card .position {
+  font-size: 12px;
+  color: #6b7280;
+  min-width: 36px;
+}
+.debater-card.active .position {
+  color: #2563eb;
+}
+.debater-card .name {
+  font-size: 15px;
+  color: #111827;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #e5e7eb;
+  color: #374151;
+}
+.btn.primary {
+  background: #2563eb;
+  color: #fff;
+}
+.btn.primary:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+.form-error {
+  color: #dc2626;
+  font-size: 13px;
+  text-align: center;
+  margin: 4px 0 0;
+}
+</style>

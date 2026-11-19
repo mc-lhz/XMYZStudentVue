@@ -430,4 +430,218 @@ onMounted(zz0);
   </div>
 </template>
 
-<style scoped src="@/styles/pages/VoicesManagePage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/VoicesManagePage-DW5sQgMQ.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.page-container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+}
+.page-content {
+  flex: 1;
+  padding: var(--spacing-md);
+}
+.content-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.page-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--spacing-md);
+}
+.page-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  margin: 0;
+}
+.preview-link {
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.tabs {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+.tab {
+  padding: 8px 18px;
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+.tab--active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  font-weight: var(--font-semibold);
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--spacing-md);
+}
+.stat-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  text-align: center;
+}
+.stat-num {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+.stat-label {
+  margin-top: 6px;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.stat-num--warn {
+  color: var(--color-warning);
+}
+.identity-stats {
+  display: flex;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  margin-top: var(--spacing-lg);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.identity-stat b {
+  color: var(--color-text);
+}
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--spacing-md);
+}
+.filter-select,
+.filter-input {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  padding: 7px 10px;
+  font-size: var(--text-sm);
+}
+.filter-input {
+  min-width: 200px;
+}
+.filter-input--narrow {
+  min-width: 90px;
+  width: 90px;
+}
+.total-hint {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.btn {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  padding: 7px 16px;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.btn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+.btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+.btn--sm {
+  padding: 4px 12px;
+  font-size: var(--text-xs);
+}
+.btn--danger {
+  color: var(--color-error);
+  border-color: var(--color-error);
+}
+.table-wrap {
+  overflow-x: auto;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+.data-table th,
+.data-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+  vertical-align: top;
+}
+.data-table th {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-medium);
+  background: var(--color-bg);
+}
+.col-content {
+  white-space: normal !important;
+  min-width: 220px;
+  max-width: 340px;
+  word-break: break-word;
+}
+.col-content a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+.col-content a:hover {
+  color: var(--color-primary);
+}
+.col-time {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+.row-takedown {
+  opacity: .55;
+}
+.status-ok {
+  color: var(--color-success);
+}
+.status-down {
+  color: var(--color-error);
+}
+.empty-cell {
+  text-align: center;
+  color: var(--color-text-placeholder);
+  padding: var(--spacing-xl) !important;
+}
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+</style>

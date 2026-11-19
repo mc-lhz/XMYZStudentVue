@@ -145,7 +145,7 @@ onMounted(()=>{
           <div class="loading-spinner" />
           <p>加载中...</p>
         </div>
-        <div v-else-if="refVal2.length === 0" class="empty-container"><div class="empty-icon" data-v-8d437b3e><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-v-8d437b3e><rect x="3" y="3" width="18" height="18" rx="2" ry="2" data-v-8d437b3e></rect><line x1="3" y1="9" x2="21" y2="9" data-v-8d437b3e></line><line x1="9" y1="21" x2="9" y2="9" data-v-8d437b3e></line></svg></div><h2 data-v-8d437b3e>暂无区域</h2><p data-v-8d437b3e>该分区暂无可用区域</p></div>
+        <div v-else-if="refVal2.length === 0" class="empty-container"><div class="empty-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg></div><h2>暂无区域</h2><p>该分区暂无可用区域</p></div>
         <div v-else id="tour-minor-section-grid" class="section-grid">
           <div v-for="(item, index) in refVal2" :key="item.id" :id='index === 0 ? "tour-first-minor-section" : undefined' class="section-card" @click="zz4(item)">
             <div class="section-cover">
@@ -180,4 +180,207 @@ onMounted(()=>{
   </div>
 </template>
 
-<style scoped src="@/styles/pages/MinorSectionPage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/MinorSectionPage-CZqyNlh9.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.page-container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+}
+.page-content {
+  flex: 1;
+  padding: var(--spacing-sm);
+}
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.page-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-lg);
+}
+.desktop-only {
+  display: none;
+}
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-2xl);
+  color: var(--color-text-secondary);
+}
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin-8d437b3e .8s linear infinite;
+  margin-bottom: var(--spacing-md);
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes spin-8d437b3e {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.empty-container {
+  text-align: center;
+  padding: var(--spacing-2xl) var(--spacing-md);
+}
+.empty-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-xl);
+}
+.empty-icon svg {
+  width: 40px;
+  height: 40px;
+}
+.empty-container h2 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-sm);
+}
+.empty-container p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-sm);
+}
+.section-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 2px 8px #0000000a;
+}
+.section-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px #00000014;
+}
+.section-card:active {
+  transform: translateY(0);
+}
+.section-cover {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.section-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section-placeholder svg {
+  width: 36px;
+  height: 36px;
+  color: #fff;
+  opacity: .8;
+}
+.section-info {
+  flex: 1;
+  padding: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.section-name {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.section-desc {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.feedback-prompt {
+  margin-top: var(--spacing-lg);
+  text-align: center;
+}
+.feedback-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+}
+.feedback-link:hover {
+  opacity: .8;
+}
+.feedback-link svg {
+  width: 16px;
+  height: 16px;
+}
+/* ── 媒体查询 @media ── */
+@media (min-width: 1024px) {
+  .desktop-only {
+    display: block;
+  }
+  .page-content {
+    padding: var(--spacing-xl);
+  }
+  .section-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+  }
+  .section-placeholder svg {
+    width: 48px;
+    height: 48px;
+  }
+  .section-info {
+    padding: var(--spacing-md);
+  }
+  .section-name {
+    font-size: var(--text-base);
+  }
+  .section-desc {
+    font-size: var(--text-sm);
+  }
+  .feedback-prompt {
+    margin-top: var(--spacing-xl);
+  }
+}
+</style>
