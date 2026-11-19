@@ -29,4 +29,36 @@ const val4 = applyDirectives(()=>{
   </nav>
 </template>
 
-<style scoped src="@/styles/pages/PageBreadcrumb.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/PageBreadcrumb-BZ4ELK69.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--text-sm);
+  flex-wrap: wrap;
+}
+.breadcrumb-link {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+.breadcrumb-link:hover {
+  color: var(--color-primary);
+}
+.breadcrumb-sep {
+  color: var(--color-text-placeholder);
+  -webkit-user-select: none;
+  user-select: none;
+}
+.breadcrumb-current {
+  color: var(--color-text);
+  font-weight: var(--font-medium);
+}
+</style>

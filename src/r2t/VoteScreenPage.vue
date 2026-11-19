@@ -172,4 +172,258 @@ onMounted(async ()=>{
   </div>
 </template>
 
-<style scoped src="@/styles/pages/VoteScreenPage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/VoteScreenPage-GhnHXzFR.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.screen-root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #f9fafb;
+  color: #1f2937;
+  font-family:
+    -apple-system,
+    PingFang SC,
+    Microsoft YaHei,
+    sans-serif;
+  padding: 32px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.placeholder {
+  margin: auto;
+  text-align: center;
+  font-size: 24px;
+  color: #6b7280;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.placeholder.error {
+  color: #dc2626;
+}
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #e5e7eb;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin-27dced3a .8s linear infinite;
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes spin-27dced3a {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  position: relative;
+  margin-top: 64px;
+}
+.topic {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #111827;
+  letter-spacing: -.02em;
+  max-width: 1200px;
+}
+.sides {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: 36px;
+}
+.sides .side {
+  font-weight: 700;
+  color: #111827;
+}
+.sides .vs {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+  opacity: .4;
+}
+.fs-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .15s;
+}
+.fs-btn:hover {
+  color: #2563eb;
+  border-color: #2563eb;
+}
+.fs-btn svg {
+  width: 20px;
+  height: 20px;
+}
+.qr-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+.countdown-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-width: 360px;
+}
+.countdown-label {
+  font-size: 26px;
+  color: #6b7280;
+  font-weight: 500;
+}
+.countdown-label.pending {
+  color: #f59e0b;
+}
+.countdown-big {
+  font-size: 220px;
+  font-weight: 800;
+  line-height: 1;
+  color: #111827;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.04em;
+  padding: 20px 40px;
+  transition: color .3s;
+}
+.countdown-big.urgent {
+  color: #dc2626;
+  animation: pulse-red-27dced3a 1s ease-in-out infinite;
+}
+.countdown-big.pending {
+  color: #d1d5db;
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes pulse-red-27dced3a {
+  50% {
+    opacity: .75;
+  }
+}
+.vote-tally {
+  font-size: 26px;
+  color: #6b7280;
+}
+.vote-tally b {
+  color: #f59e0b;
+  font-size: 40px;
+  margin: 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+.qr-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.qr-img {
+  width: min(60vh, 640px);
+  height: min(60vh, 640px);
+  display: block;
+}
+.scan-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+}
+.ended-stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: #6b7280;
+}
+.ended-title {
+  font-size: 72px;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -.02em;
+}
+.ended-sub {
+  font-size: 28px;
+  color: #6b7280;
+}
+/* ── 媒体查询 @media ── */
+@media (max-width: 768px) {
+  .screen-root {
+    padding: 20px 16px;
+    gap: 20px;
+  }
+  .head {
+    margin-top: 24px;
+  }
+  .topic {
+    font-size: 28px;
+  }
+  .sides {
+    font-size: 18px;
+    gap: 16px;
+  }
+  .sides .vs {
+    font-size: 14px;
+  }
+  .fs-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .qr-stage {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .countdown-big {
+    font-size: 120px;
+    padding: 12px;
+  }
+  .countdown-label,
+  .vote-tally {
+    font-size: 18px;
+  }
+  .vote-tally b {
+    font-size: 26px;
+  }
+  .qr-area {
+    gap: 14px;
+  }
+  .qr-img {
+    width: 360px;
+    height: 360px;
+  }
+  .scan-title {
+    font-size: 22px;
+  }
+  .ended-title {
+    font-size: 44px;
+  }
+  .ended-sub {
+    font-size: 20px;
+  }
+}
+</style>
