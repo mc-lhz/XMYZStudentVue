@@ -1,0 +1,16 @@
+# CSS 生产级还原 · 进度日志
+
+> 分支：refactor/css-inline-sfc（基于 refactor/render-to-template @ 249d2f6）
+> 主战场：src/r2t/（template SFC）｜每批 10 组件，每批独立 commit
+> 提交前缀：refactor(r2t-css):
+> 铁律：不改 views、不删 assets 原始 CSS、不改 r2t-verify.sh 判定、失败回滚重试2次、每动作即写日志
+
+## 环境事实（已确认）
+- sass 未安装 → 内联用 <style scoped> 纯 CSS（不引入新依赖）
+- src/styles/pages/ 实际 72 个 CSS；src/main.js 全局 import 73 行 CSS
+- scopeId 跨组件共享=0；深度选择器(:deep/:slotted/:global)=0；keyframes 无跨文件引用
+- 统计口径：highrisk_union=50 / degraded_static=34 / degraded_anim=30 / degraded_style=77
+  （34+30=64>50 因 14 个组件兼具两类降级，并集为 50）
+
+## 基线（阶段1）
+[基线] CSS 数量=72 | main.js CSS import=73 | r2t组件=77 | views组件(render产物)=67
