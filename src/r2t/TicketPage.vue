@@ -164,13 +164,13 @@ watch(()=>useUserStore1.isLoggedIn, (val1)=>{
                我的票据 
             </button>
           </div>
-          <div v-if="refVal2.length === 0" class="empty-container"><div class="empty-icon" data-v-20f626b3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-v-20f626b3><rect x="3" y="4" width="18" height="18" rx="2" ry="2" data-v-20f626b3></rect><line x1="16" y1="2" x2="16" y2="6" data-v-20f626b3></line><line x1="8" y1="2" x2="8" y2="6" data-v-20f626b3></line><line x1="3" y1="10" x2="21" y2="10" data-v-20f626b3></line></svg></div><h2 data-v-20f626b3>暂无活动</h2><p data-v-20f626b3>当前筛选条件下没有活动</p></div>
+          <div v-if="refVal2.length === 0" class="empty-container"><div class="empty-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></div><h2>暂无活动</h2><p>当前筛选条件下没有活动</p></div>
           <template v-else>
             <div class="activities-list" :class='{ "is-loading": refVal8 }'>
               <div v-for="item in refVal2" :key="item.id" class="activity-card" @click="zz4(item.id)">
                 <div class="activity-cover">
                   <img v-if="item.imageUrl" :src="item.imageUrl" :alt="item.name" class="cover-image" />
-                  <div v-else class="cover-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-v-20f626b3><rect x="3" y="4" width="18" height="18" rx="2" ry="2" data-v-20f626b3></rect><line x1="16" y1="2" x2="16" y2="6" data-v-20f626b3></line><line x1="8" y1="2" x2="8" y2="6" data-v-20f626b3></line><line x1="3" y1="10" x2="21" y2="10" data-v-20f626b3></line></svg></div>
+                  <div v-else class="cover-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></div>
                   <span class="status-badge" :class="zz6(item.status).class">{{ zz6(item.status).label }}</span>
                 </div>
                 <div class="activity-info">
@@ -211,4 +211,389 @@ watch(()=>useUserStore1.isLoggedIn, (val1)=>{
   </div>
 </template>
 
-<style scoped src="@/styles/pages/TicketPage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/TicketPage-B1h3C9yL.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.page-container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+}
+.page-content {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-sm);
+}
+.content-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.page-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-lg);
+}
+.desktop-only {
+  display: none;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+.filter-tabs {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+.filter-tab {
+  padding: 6px 12px;
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--color-text-secondary);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.filter-tab:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+.filter-tab.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+.my-tickets-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  background: var(--color-primary-bg);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.my-tickets-btn:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+.my-tickets-btn:active {
+  transform: scale(.96);
+}
+.my-tickets-btn svg {
+  width: 14px;
+  height: 14px;
+}
+.login-prompt {
+  text-align: center;
+  padding: var(--spacing-2xl) var(--spacing-md);
+}
+.prompt-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-bg);
+  color: var(--color-primary);
+  border-radius: var(--radius-xl);
+}
+.prompt-icon svg {
+  width: 40px;
+  height: 40px;
+}
+.login-prompt h2 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-sm);
+}
+.login-prompt p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+.login-btn {
+  padding: var(--spacing-sm) var(--spacing-xl);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: #fff;
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.login-btn:hover {
+  background: var(--color-primary-dark);
+}
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-2xl);
+  color: var(--color-text-secondary);
+}
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin-20f626b3 .8s linear infinite;
+  margin-bottom: var(--spacing-md);
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes spin-20f626b3 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.empty-container {
+  text-align: center;
+  padding: var(--spacing-2xl) var(--spacing-md);
+}
+.empty-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-xl);
+}
+.empty-icon svg {
+  width: 40px;
+  height: 40px;
+}
+.empty-container h2 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-sm);
+}
+.empty-container p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.activities-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  transition: opacity var(--transition-fast);
+}
+.activities-list.is-loading {
+  opacity: .5;
+  pointer-events: none;
+}
+.activity-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-card);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 2px 8px #0000000a;
+}
+.activity-card:hover {
+  box-shadow: 0 4px 16px #00000014;
+  transform: translateY(-2px);
+}
+.activity-card:active {
+  transform: translateY(0);
+}
+.activity-cover {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  flex-shrink: 0;
+}
+.cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cover-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(
+      135deg,
+      var(--color-border) 0%,
+      var(--color-bg) 100%);
+  color: var(--color-text-placeholder);
+}
+.cover-placeholder svg {
+  width: 40px;
+  height: 40px;
+}
+.status-badge {
+  position: absolute;
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+  padding: 4px 10px;
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  border-radius: var(--radius-full);
+  color: #fff;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.status-badge.status-active {
+  background: #22c55ee6;
+}
+.status-badge.status-published {
+  background: #3b82f6e6;
+}
+.status-badge.status-ended {
+  background: #6b7280e6;
+}
+.status-badge.status-cancelled {
+  background: #ef4444e6;
+}
+.activity-info {
+  flex: 1;
+  padding: var(--spacing-md);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+.activity-name {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.activity-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.activity-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+  margin-top: var(--spacing-xs);
+}
+.meta-divider {
+  color: var(--color-border);
+}
+.activity-arrow {
+  display: none;
+}
+.load-more {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-md) 0;
+}
+.load-more-btn {
+  padding: var(--spacing-sm) var(--spacing-xl);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  background: var(--color-primary-bg);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.load-more-btn:hover:not(:disabled) {
+  background: var(--color-primary);
+  color: #fff;
+}
+.load-more-btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+.no-more {
+  text-align: center;
+  padding: var(--spacing-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-placeholder);
+}
+/* ── 媒体查询 @media ── */
+@media (min-width: 1024px) {
+  .desktop-only {
+    display: block;
+  }
+  .page-content {
+    padding: var(--spacing-xl);
+  }
+  .content-container {
+    max-width: 900px;
+  }
+  .section-header {
+    margin-bottom: var(--spacing-md);
+  }
+  .filter-tab,
+  .my-tickets-btn {
+    padding: 8px 16px;
+    font-size: var(--text-sm);
+  }
+  .my-tickets-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .activities-list {
+    gap: var(--spacing-lg);
+  }
+  .activity-card {
+    flex-direction: row;
+  }
+  .activity-cover {
+    width: 180px;
+    height: 120px;
+  }
+  .activity-info {
+    padding: var(--spacing-lg);
+    justify-content: center;
+  }
+  .activity-name {
+    font-size: var(--text-lg);
+  }
+  .activity-desc {
+    font-size: var(--text-base);
+  }
+  .activity-meta {
+    font-size: var(--text-sm);
+  }
+  .activity-arrow {
+    display: flex;
+    align-items: center;
+    padding: 0 var(--spacing-lg);
+    color: var(--color-text-placeholder);
+  }
+  .activity-arrow svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+</style>

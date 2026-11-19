@@ -9,9 +9,75 @@ const { text } = props;
 
 <template>
   <div class="vx-loading">
-    <div class="vx-loading-stage" data-v-7d721bc1><svg class="vx-loading-pen" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-v-7d721bc1><path d="M4 20 l1.2 -4.2 L16.6 4.4 a2 2 0 0 1 2.8 0 l0.2 0.2 a2 2 0 0 1 0 2.8 L8.2 18.8 Z" data-v-7d721bc1></path><path d="M14.5 6.5 l3 3" data-v-7d721bc1></path></svg><span class="vx-loading-line" data-v-7d721bc1></span></div>
+    <div class="vx-loading-stage"><svg class="vx-loading-pen" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 l1.2 -4.2 L16.6 4.4 a2 2 0 0 1 2.8 0 l0.2 0.2 a2 2 0 0 1 0 2.8 L8.2 18.8 Z"></path><path d="M14.5 6.5 l3 3"></path></svg><span class="vx-loading-line"></span></div>
     <span class="vx-loading-text vx-kaiti">{{ text }}</span>
   </div>
 </template>
 
-<style scoped src="@/styles/pages/VxLoading.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/VxLoading-WmPcAr0E.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.vx-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 44px 16px;
+  color: var(--vx-ink-faint);
+}
+.vx-loading-stage {
+  position: relative;
+  width: 88px;
+  height: 34px;
+}
+.vx-loading-pen {
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  margin-left: -13px;
+  animation: vx-pen-write-7d721bc1 1.15s ease-in-out infinite alternate;
+}
+.vx-loading-line {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 72px;
+  margin-left: -36px;
+  border-bottom: 1.5px dashed var(--vx-line-dash);
+  transform-origin: left center;
+  animation: vx-pen-line-7d721bc1 1.15s ease-in-out infinite alternate;
+}
+.vx-loading-text {
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes vx-pen-write-7d721bc1 {
+  0% {
+    transform: translate(-26px) rotate(-3deg);
+  }
+  30% {
+    transform: translate(-10px, -3px) rotate(4deg);
+  }
+  60% {
+    transform: translate(8px, -1px) rotate(-5deg);
+  }
+  to {
+    transform: translate(26px, -3px) rotate(3deg);
+  }
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes vx-pen-line-7d721bc1 {
+  0% {
+    transform: scaleX(.15);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+</style>
