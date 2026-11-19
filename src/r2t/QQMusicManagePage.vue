@@ -268,7 +268,7 @@ async function onClick() {
         <div class="breadcrumb-wrapper">
           <PageBreadcrumb />
         </div>
-        <div class="page-header-section" data-v-d049d8e2><div class="header-main" data-v-d049d8e2><div class="header-text" data-v-d049d8e2><h1 class="page-title" data-v-d049d8e2>QQ音乐管理</h1><p class="page-subtitle" data-v-d049d8e2>管理QQ音乐账号登录状态</p></div></div></div>
+        <div class="page-header-section"><div class="header-main"><div class="header-text"><h1 class="page-title">QQ音乐管理</h1><p class="page-subtitle">管理QQ音乐账号登录状态</p></div></div></div>
         <div v-if="refVal" class="loading-container">
           <div class="loading-spinner" />
           <p>加载中...</p>
@@ -319,10 +319,10 @@ async function onClick() {
                 </svg>
                  刷新状态 
               </button>
-              <button class="action-button primary" @click="onClick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-v-d049d8e2><rect x="3" y="3" width="7" height="7" data-v-d049d8e2></rect><rect x="14" y="3" width="7" height="7" data-v-d049d8e2></rect><rect x="3" y="14" width="7" height="7" data-v-d049d8e2></rect><rect x="14" y="14" width="7" height="7" data-v-d049d8e2></rect></svg>{{ refVal2?.loggedIn && !refVal2?.expired ? "重新登录" : "扫码登录" }}</button>
+              <button class="action-button primary" @click="onClick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg>{{ refVal2?.loggedIn && !refVal2?.expired ? "重新登录" : "扫码登录" }}</button>
             </div>
           </div>
-          <div class="info-card" data-v-d049d8e2><h3 class="info-title" data-v-d049d8e2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-v-d049d8e2><circle cx="12" cy="12" r="10" data-v-d049d8e2></circle><line x1="12" y1="16" x2="12" y2="12" data-v-d049d8e2></line><line x1="12" y1="8" x2="12.01" y2="8" data-v-d049d8e2></line></svg> 使用说明 </h3><ul class="info-list" data-v-d049d8e2><li data-v-d049d8e2>QQ音乐账号用于获取音乐资源，需要保持登录状态</li><li data-v-d049d8e2>登录凭证有效期有限，过期后需要重新扫码登录</li><li data-v-d049d8e2>建议在凭证即将过期时提前刷新登录</li><li data-v-d049d8e2>扫码登录需要使用QQ或QQ音乐APP扫描</li></ul></div>
+          <div class="info-card"><h3 class="info-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> 使用说明 </h3><ul class="info-list"><li>QQ音乐账号用于获取音乐资源，需要保持登录状态</li><li>登录凭证有效期有限，过期后需要重新扫码登录</li><li>建议在凭证即将过期时提前刷新登录</li><li>扫码登录需要使用QQ或QQ音乐APP扫描</li></ul></div>
         </template>
       </div>
     </main>
@@ -372,4 +372,465 @@ async function onClick() {
   </div>
 </template>
 
-<style scoped src="@/styles/pages/QQMusicManagePage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/QQMusicManagePage-rbrWRbLm.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.page-container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+}
+.page-content {
+  flex: 1;
+  padding: var(--spacing-sm);
+}
+.content-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.breadcrumb-wrapper {
+  display: none;
+  margin-bottom: var(--spacing-lg);
+}
+.page-header-section {
+  margin-bottom: var(--spacing-md);
+}
+.header-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+.header-text {
+  display: none;
+}
+.page-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-xs);
+}
+.page-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-2xl);
+  color: var(--color-text-secondary);
+}
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin-d049d8e2 .8s linear infinite;
+  margin-bottom: var(--spacing-md);
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes spin-d049d8e2 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.status-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+.status-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+.status-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.status-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.status-icon.status-success {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+.status-icon.status-warning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+.status-icon.status-error {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
+.status-icon.status-unknown {
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+}
+.status-text {
+  flex: 1;
+  min-width: 0;
+}
+.status-label {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-xs);
+}
+.status-label.status-success {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+.status-label.status-warning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+.status-label.status-error {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
+.status-label.status-unknown {
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+}
+.status-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.status-details {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-xs) 0;
+}
+.detail-item:not(:last-child) {
+  border-bottom: 1px solid var(--color-border);
+}
+.detail-label {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.detail-value {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+}
+.detail-value.text-warning {
+  color: var(--color-warning);
+}
+.status-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+.action-button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.action-button svg {
+  width: 16px;
+  height: 16px;
+}
+.action-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+.action-button.primary {
+  background: var(--color-primary);
+  color: #fff;
+}
+.action-button.primary:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+.action-button.secondary {
+  background: var(--color-border);
+  color: var(--color-text);
+}
+.action-button.secondary:hover:not(:disabled) {
+  background: var(--color-text-placeholder);
+}
+.info-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+}
+.info-title {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  margin-bottom: var(--spacing-md);
+}
+.info-title svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-primary);
+}
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.info-list li {
+  position: relative;
+  padding-left: var(--spacing-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+.info-list li:not(:last-child) {
+  margin-bottom: var(--spacing-xs);
+}
+.info-list li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 4px;
+  height: 4px;
+  background: var(--color-text-placeholder);
+  border-radius: 50%;
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: #00000080;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: var(--spacing-md);
+}
+.modal-content {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  max-width: 360px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  margin-bottom: var(--spacing-xs);
+  text-align: center;
+}
+.modal-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+.modal-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: center;
+  margin-top: var(--spacing-lg);
+}
+.modal-btn {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.modal-btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+.modal-btn.cancel {
+  background: var(--color-border);
+  color: var(--color-text);
+}
+.modal-btn.cancel:hover:not(:disabled) {
+  background: var(--color-text-placeholder);
+}
+.modal-btn.confirm {
+  background: var(--color-primary);
+  color: #fff;
+}
+.modal-btn.confirm:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+.qrcode-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 200px;
+  justify-content: center;
+}
+.qrcode-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--color-text-secondary);
+}
+.qrcode-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #fff;
+}
+.qrcode-wrapper.expired {
+  opacity: .3;
+}
+.qrcode-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.qrcode-overlay {
+  position: absolute;
+  inset: 0;
+  background: #000000b3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  gap: var(--spacing-xs);
+  opacity: 1;
+}
+.qrcode-wrapper.expired .qrcode-overlay {
+  opacity: 1;
+}
+.qrcode-overlay svg {
+  width: 32px;
+  height: 32px;
+}
+.qrcode-overlay span {
+  font-size: var(--text-sm);
+}
+.qrcode-refresh-click {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+.qrcode-timer {
+  margin-top: var(--spacing-sm);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+.qrcode-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.qrcode-status.status-success {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+.qrcode-status.status-info {
+  background: var(--color-info-bg);
+  color: var(--color-info);
+}
+.qrcode-status.status-error {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
+.qrcode-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+/* ── 媒体查询 @media ── */
+@media (min-width: 768px) {
+  .action-button {
+    flex: none;
+    min-width: 140px;
+  }
+}
+/* ── 媒体查询 @media ── */
+@media (min-width: 1024px) {
+  .breadcrumb-wrapper {
+    display: block;
+  }
+  .page-content {
+    padding: var(--spacing-xl);
+  }
+  .page-header-section {
+    margin-bottom: var(--spacing-lg);
+  }
+  .header-main {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .header-text {
+    display: block;
+  }
+  .page-title {
+    font-size: var(--text-2xl);
+  }
+  .page-subtitle {
+    font-size: var(--text-base);
+  }
+}
+.modal-fade-enter-active,
+.modal-fade-leave-active {
+  transition: opacity .2s ease;
+}
+.modal-fade-enter-from,
+.modal-fade-leave-to {
+  opacity: 0;
+}
+.modal-scale-enter-active,
+.modal-scale-leave-active {
+  transition: all .2s ease;
+}
+.modal-scale-enter-from,
+.modal-scale-leave-to {
+  opacity: 0;
+  transform: scale(.9);
+}
+</style>
