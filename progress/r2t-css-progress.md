@@ -24,3 +24,6 @@
 [2026-11-19 22:35 CST] stage 3 | batch 7 | QQMusicManagePage RatingMajorSectionsPage RatingMinorSectionsPage RatingSchoolsPage CampaignManagePage CampaignSubmissionPage CampusManagePage DormManagePage MessageManagePage RatingCollectionsPage | 阶段 内联+验收+提交 | 结果 OK | 5fb1fd5; CSS专项10/10, build✅ 五项全PASS
 [2026-11-19 22:36 CST] stage 3 | batch 8 | RatingContributionsPage DesignSystemPage | 阶段 内联+验收+提交 | 结果 OK | 41c8077; CSS专项2/2, build✅ 五项全PASS
 [2026-11-19 22:38 CST] stage 3 | batch 9 | ScreenPage/useVoiceIdentity/voices-theme | 阶段 回填+追加内联+验收+提交 | 结果 OK | a872f93; CSS专项3/3, 3个漏回填CSS已从原始复制, 模板剥离data-v=5(ScreenPage)
+[全局扫描] r2t组件77 | 内联75 | 外链残留0 | data-v残留0 | 无style=2(VxFooter/VxTabs原始无CSS) | keyframes244(114原有+回填)
+[keyframes专项] 定义/引用不配对=0 | 编译重命名正常 | 无跨块引用
+[口径] highrisk_union=50/degraded_static=34/degraded_anim=30/degraded_style=77; 34+30=64>50因14组件兼具两类降级,并集为50
