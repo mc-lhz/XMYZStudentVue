@@ -215,4 +215,351 @@ directiveUm(()=>{
   </Transition>
 </template>
 
-<style scoped src="@/styles/pages/MusicPlayer.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/MusicPlayer-C0wDtiTq.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.floating-disc {
+  position: fixed;
+  right: var(--spacing-md);
+  bottom: 80px;
+  z-index: 200;
+  cursor: pointer;
+}
+.disc-wrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 20px #0003;
+  animation: none;
+}
+.floating-disc.playing .disc-wrapper {
+  animation: spin-7172e2b6 8s linear infinite;
+}
+.disc-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.disc-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px;
+  height: 16px;
+  background: var(--color-card);
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+}
+.disc-control {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 24px;
+  height: 24px;
+  background: var(--color-primary);
+  color: #fff;
+  border: 2px solid var(--color-card);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.disc-control:hover {
+  transform: scale(1.1);
+}
+.disc-control svg {
+  width: 10px;
+  height: 10px;
+}
+.disc-control .loading-icon {
+  animation: spin-7172e2b6 1s linear infinite;
+}
+.player-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 1000;
+}
+.player-modal {
+  background: var(--color-card);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  padding: var(--spacing-md);
+  padding-bottom: calc(var(--spacing-xl) + env(safe-area-inset-bottom));
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-handle {
+  width: 40px;
+  height: 4px;
+  background: var(--color-border);
+  border-radius: 2px;
+  margin: 0 auto var(--spacing-md);
+}
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-lg);
+}
+.modal-title {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-medium);
+}
+.close-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  border: none;
+  border-radius: var(--radius-full);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.close-btn:hover {
+  background: var(--color-border);
+  color: var(--color-error);
+}
+.close-btn svg {
+  width: 18px;
+  height: 18px;
+}
+.album-disc-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--spacing-lg);
+}
+.album-disc {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  box-shadow:
+    0 0 0 8px var(--color-bg),
+    0 0 0 10px var(--color-border),
+    0 10px 40px #0003;
+  animation: none;
+}
+.album-disc.playing {
+  animation: spin-7172e2b6 8s linear infinite;
+}
+.album-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.album-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  background: var(--color-card);
+  border-radius: 50%;
+  border: 4px solid var(--color-border);
+  box-shadow: inset 0 2px 4px #0000001a;
+}
+.song-info {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+.song-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-xs);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.song-artist {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  margin-bottom: 2px;
+}
+.song-album {
+  font-size: var(--text-sm);
+  color: var(--color-text-placeholder);
+}
+.progress-section {
+  margin-bottom: var(--spacing-lg);
+}
+.progress-bar {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+.progress-bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+}
+.progress-fill {
+  position: absolute;
+  left: 0;
+  height: 4px;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  transition: width .1s linear;
+}
+.progress-thumb {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  transform: translate(-50%);
+  box-shadow: 0 2px 6px #0003;
+}
+.time-display {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  color: var(--color-text-placeholder);
+  margin-top: var(--spacing-xs);
+}
+.control-section {
+  display: flex;
+  justify-content: center;
+  padding-bottom: var(--spacing-md);
+}
+.main-play-btn {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.main-play-btn:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+.main-play-btn:active:not(:disabled) {
+  transform: scale(.95);
+}
+.main-play-btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+.main-play-btn svg {
+  width: 28px;
+  height: 28px;
+}
+.main-play-btn.loading .loading-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid rgba(255, 255, 255, .3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin-7172e2b6 .8s linear infinite;
+}
+/* ── 动画关键帧 @keyframes ── */
+@keyframes spin-7172e2b6 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.disc-pop-enter-active,
+.disc-pop-leave-active {
+  transition: all .3s ease;
+}
+.disc-pop-enter-from,
+.disc-pop-leave-to {
+  opacity: 0;
+  transform: scale(.5);
+}
+.modal-fade-enter-active,
+.modal-fade-leave-active {
+  transition: opacity .2s ease;
+}
+.modal-fade-enter-from,
+.modal-fade-leave-to {
+  opacity: 0;
+}
+.modal-slide-enter-active,
+.modal-slide-leave-active {
+  transition: all .3s ease;
+}
+.modal-slide-enter-from,
+.modal-slide-leave-to {
+  opacity: 0;
+  transform: translateY(100%);
+}
+/* ── 媒体查询 @media ── */
+@media (min-width: 768px) {
+  .floating-disc {
+    bottom: 100px;
+    right: var(--spacing-xl);
+  }
+  .disc-wrapper {
+    width: 64px;
+    height: 64px;
+  }
+  .disc-center {
+    width: 18px;
+    height: 18px;
+  }
+  .disc-control {
+    width: 28px;
+    height: 28px;
+  }
+  .disc-control svg {
+    width: 12px;
+    height: 12px;
+  }
+  .player-modal-overlay {
+    align-items: center;
+    padding: var(--spacing-xl);
+  }
+  .player-modal {
+    border-radius: var(--radius-xl);
+    max-width: 400px;
+    padding-bottom: var(--spacing-xl);
+  }
+  .modal-handle {
+    display: none;
+  }
+  .album-disc {
+    width: 240px;
+    height: 240px;
+  }
+  .album-center {
+    width: 48px;
+    height: 48px;
+  }
+  .modal-slide-enter-from,
+  .modal-slide-leave-to {
+    transform: scale(.95);
+  }
+}
+</style>

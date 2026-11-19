@@ -50,7 +50,7 @@ onMounted(()=>{
         <div class="breadcrumb-wrapper">
           <PageBreadcrumb />
         </div>
-        <div class="page-header-section" data-v-4c79e075><div class="header-main" data-v-4c79e075><div class="header-text" data-v-4c79e075><h1 class="page-title" data-v-4c79e075>时间线管理</h1><p class="page-subtitle" data-v-4c79e075>管理瞬间、活动和标签</p></div></div></div>
+        <div class="page-header-section"><div class="header-main"><div class="header-text"><h1 class="page-title">时间线管理</h1><p class="page-subtitle">管理瞬间、活动和标签</p></div></div></div>
         <div class="menu-list">
           <div v-for="item in list" :key="item.path" class="menu-card" @click="zz0(item.path)">
             <div class="menu-icon" :class="item.icon">
@@ -86,4 +86,143 @@ onMounted(()=>{
   </div>
 </template>
 
-<style scoped src="@/styles/pages/MuseumIndexPage.css"></style>
+<style scoped>
+/*!
+ * Smart-restored (UTF-8 decoded) CSS — annotated
+ * Source : assets/MuseumIndexPage-DN5PWdBQ.css
+ * Origin : https://xmyzstudent.com/
+ * Date   : 2026-07-21
+ * Note   : Beautified by esbuild; \uXXXX decoded to UTF-8; section comments added.
+ */
+.page-container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+}
+.page-content {
+  flex: 1;
+  padding: var(--spacing-sm);
+}
+.content-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.breadcrumb-wrapper {
+  display: none;
+  margin-bottom: var(--spacing-lg);
+}
+.page-header-section {
+  margin-bottom: var(--spacing-lg);
+}
+.header-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+.header-text {
+  display: none;
+}
+.page-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--spacing-xs);
+}
+.page-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+.menu-card {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.menu-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 2px 8px #0000000f;
+}
+.menu-card:active {
+  transform: scale(.98);
+}
+.menu-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-bg);
+  color: var(--color-primary);
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+}
+.menu-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.menu-info {
+  flex: 1;
+  min-width: 0;
+}
+.menu-title {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  margin-bottom: 4px;
+}
+.menu-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.menu-arrow {
+  color: var(--color-text-placeholder);
+  flex-shrink: 0;
+}
+.menu-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+/* ── 媒体查询 @media ── */
+@media (min-width: 1024px) {
+  .breadcrumb-wrapper {
+    display: block;
+  }
+  .page-content {
+    padding: var(--spacing-xl);
+  }
+  .header-text {
+    display: block;
+  }
+  .page-title {
+    font-size: var(--text-2xl);
+  }
+  .page-subtitle {
+    font-size: var(--text-base);
+  }
+  .menu-card {
+    padding: var(--spacing-xl);
+  }
+  .menu-icon {
+    width: 56px;
+    height: 56px;
+  }
+  .menu-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+  .menu-title {
+    font-size: var(--text-lg);
+  }
+}
+</style>
