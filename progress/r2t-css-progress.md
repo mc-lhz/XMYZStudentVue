@@ -28,3 +28,4 @@
 [keyframes专项] 定义/引用不配对=0 | 编译重命名正常 | 无跨块引用
 [口径] highrisk_union=50/degraded_static=34/degraded_anim=30/degraded_style=77; 34+30=64>50因14组件兼具两类降级,并集为50
 [2026-11-21 08:47 CST] push | 推送当前分支HEAD到 https://github.com/mc-lhz/XMYZStudentVue main | 结果 OK | commit 66babfb8; 292文件/6.2MB; github.com:443不通改用Git Data API; 令牌内存使用未落盘,临时凭据已删
+[2026-11-21 08:57 CST] push-all | git直连恢复后推送全部分支+完整历史 | 结果 OK | remote main=203cfbd(最新成果), refactor/css-inline-sfc=203cfbd, refactor/render-to-template=249d2f6; 85提交历史保留; 临时凭据已删
