@@ -24,19 +24,21 @@ workflow 用 `vite build --base=/XMYZStudentVue/`（命令行覆盖，不改 vit
    也可点 **Run workflow** 手动触发一次。
 4. 部署完成后访问 https://mc-lhz.github.io/XMYZStudentVue/ 验证。
 
-## API Mock（静态站点动态数据）
+## API Mock（复用上游 · 外部注入 · 零业务源码改动）
 
-Pages 是纯静态托管，真实后端 `api.xmyzstudent.com` 会拒绝来自 `mc-lhz.github.io` 的跨域请求（CORS），导致动态数据全空。已实现前端 mock 层：
+Pages 是纯静态托管，真实后端 `api.xmyzstudent.com` 拒绝跨域请求（CORS），动态数据全空。最终方案**复用上游项目自带的外部注入脚本**，不修改任何业务源码：
 
-- `src/utils/mockAdapter.js`：axios mock adapter，按 URL 返回统一 `{code,message,data}` 结构；列表接口返回 `{records,items,total}` 分页结构，详情/统计返回对象。
-- `src/utils/http.js`：`VITE_ENABLE_MOCK==='true'` 时挂载全局 adapter（覆盖 http 实例与 debate 独立实例）。
-- `.env.mock`：`VITE_ENABLE_MOCK=true`；workflow build 加 `--mode mock` 加载它。
-- **本地 dev 不启用 mock**，仍连真实后端；只有 Pages 构建（--mode mock）才注入。
+- **复用上游脚本**：`__dev-auth.js` 来自上游站点 `mc-lhz.github.io/XMYZStudent/`（原样文件见 `/workspace/XMYZStudent/__dev-auth.js`，md5 `eb18dd9e`）。它拦截 `api.xmyzstudent.com` 的 XHR/fetch 返回 mock，注入登录态，并有「缺失字段兜底代理」防白屏；带运行时开关 `__devAuth.mock(false)`、`?mock=0`。
+- **复用上游真实数据**：增强版在脚本内内联了 7 个公开接口的**真实录制响应**（banner 真实公告、评分热榜、random、collections、schools、voices questions、debate），替代手写假数据。数据录制于 `https://api.xmyzstudent.com/api/v2` 无需 token 的公开接口。
+- **外部注入**：`scripts/inject/inject.sh` 在 build 后把脚本复制进 dist，并在 `dist/index.html` 主 bundle 之前注入一行 `<script>`。业务源码（`src/`、`index.html` 源码）**一个字未改**，只在 CI 里 patch 构建产物。
+- **本地 dev 不受影响**：注入只发生在 CI 构建后；本地 `npm run dev` 仍连真实后端。
 
-实测：mock 模式下全 44 个静态路由零运行时错误，`/voices` 等数据页正常渲染，浏览器无 CORS / 失败请求 / 控制台错误。
+产物：`scripts/inject/__dev-auth.js`（增强脚本）、`scripts/inject/inject.sh`（注入器）。
+
+实测：全 44 静态路由零运行时错误；首页渲染真实 banner、评分社区渲染真实热榜（"数学限时训练 3.8 分/724 人评分"等）；浏览器真实 API 请求 0、失败 0、控制台错误 0。
 
 ## 本地验证结果（已实测）
 
-- `npm run build -- --base=/XMYZStudentVue/ --mode mock` 构建通过，资源路径指向 `/XMYZStudentVue/assets/`。
+- `npm run build -- --base=/XMYZStudentVue/` + 注入脚本：构建通过，资源路径指向 `/XMYZStudentVue/assets/`。
 - 五项验收全绿：build / 语法 / 路由 34/34 / 首页像素 RMS=0 / 动画 0 降级。
-- 路由改动后本地 dev 行为不变（base 仍 `/XMYZStudent/`、不走 mock）。
+- 业务源码零改动：注入仅作用于 dist 产物，本地 dev 行为完全不变（base 仍 `/XMYZStudent/`、无 mock）。
