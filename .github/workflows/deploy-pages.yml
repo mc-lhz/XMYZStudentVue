@@ -41,9 +41,9 @@ jobs:
         run: npm ci
 
       - name: Build
-        # 命令行覆盖 base，不改 vite.config.js / package.json 的构建语义。
-        # 路由用 import.meta.env.BASE_URL，会跟随该 base，无需改源码。
-        run: npm run build -- --base=${{ env.BASE_PATH }}
+        # --base 覆盖 base 为 Pages 子路径（不改 vite.config.js）
+        # --mode mock 加载 .env.mock，启用前端 mock（静态站点无后端、CORS 不可达）
+        run: npm run build -- --base=${{ env.BASE_PATH }} --mode mock
 
       - name: SPA fallback
         # history 路由的深层链接在 Pages 上刷新会 404，

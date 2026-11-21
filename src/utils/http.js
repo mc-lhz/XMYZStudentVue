@@ -1,8 +1,16 @@
 // 由 bundle 精确还原：axios 实例 + 请求/响应拦截器
 // baseURL / 超时 / Bearer 注入 / 401 事件派发均来自原产物（index-DJrtCu9i.js 7498-7510）
 import axios from 'axios'
+import { createMockAdapter } from './mockAdapter'
 
 export const API_BASE_URL = 'https://api.xmyzstudent.com/api/v2'
+
+// Pages 静态站点：真实后端 CORS 不可达，启用统一 mock adapter。
+// 设置全局默认 adapter，可同时覆盖本实例与 debate.js 里 axiosLib.create() 的独立实例。
+export const MOCK_ENABLED = import.meta.env.VITE_ENABLE_MOCK === 'true'
+if (MOCK_ENABLED) {
+  axios.defaults.adapter = createMockAdapter()
+}
 
 const http = axios.create({
   baseURL: API_BASE_URL,
