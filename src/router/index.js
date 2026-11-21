@@ -440,7 +440,9 @@ const routes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory('/XMYZStudent/'),
+  // base 跟随 Vite 的 BASE_URL：本地 dev 为 /XMYZStudent/（行为不变），
+  // Pages 部署时由 CI 的 `vite build --base=/XMYZStudentVue/` 注入，自动匹配站点子路径
+  history: createWebHistory(import.meta.env.BASE_URL),
   scrollBehavior(to, from, saved) {
     return saved || { top: 0 }
   },
