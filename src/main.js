@@ -73,6 +73,10 @@ import './styles/pages/VoicesHomePage.css'
 import './styles/pages/VoicesManagePage.css'
 import './styles/pages/VoicesMinePage.css'
 import './styles/pages/VoicesQuestionDetailPage.css'
+// voice 共享作用域样式：承载 VxNoticeHost(62cd8186) / IdentityBindModal(204de06a) / VxPen(b7bc9f6b)
+// 原始产物由入口 JS 全局加载，还原时曾遗漏，导致 voice 组件族整片失样。
+import './styles/pages/voices-theme.css'
+import './styles/pages/useVoiceIdentity.css'
 import './styles/pages/VoteDisplayPage.css'
 import './styles/pages/VotePage.css'
 import './styles/pages/VoteScreenPage.css'

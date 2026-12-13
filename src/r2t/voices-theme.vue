@@ -95,7 +95,7 @@ function onClick() {
   padding-right: 26px;
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes vx-notice-stamp-62cd8186 
+@keyframes vx-notice-stamp-62cd8186 {
   0% {
     transform: rotate(30deg) scale(1.9);
     opacity: 0;
@@ -125,7 +125,7 @@ function onClick() {
   transform: translateY(-20px) rotate(-1.5deg);
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -151,7 +151,7 @@ function onClick() {
     U+1f359-1f37e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -193,7 +193,7 @@ function onClick() {
     U+1f1e6-1f1e8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -281,7 +281,7 @@ function onClick() {
     U+fee0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -389,7 +389,7 @@ function onClick() {
     U+af34;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -467,7 +467,7 @@ function onClick() {
     U+9f39;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -545,7 +545,7 @@ function onClick() {
     U+9df9;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -645,7 +645,7 @@ function onClick() {
     U+9c39;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -738,7 +738,7 @@ function onClick() {
     U+9a5a-9a5b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -833,7 +833,7 @@ function onClick() {
     U+98c6-98c7;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -917,7 +917,7 @@ function onClick() {
     U+9727;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -963,7 +963,7 @@ function onClick() {
     U+95b8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1002,7 +1002,7 @@ function onClick() {
     U+94de-94e6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1068,7 +1068,7 @@ function onClick() {
     U+940e-940f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1162,7 +1162,7 @@ function onClick() {
     U+92b6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1254,7 +1254,7 @@ function onClick() {
     U+9149-914a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1349,7 +1349,7 @@ function onClick() {
     U+8fda;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1448,7 +1448,7 @@ function onClick() {
     U+8e2b-8e2c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1531,7 +1531,7 @@ function onClick() {
     U+8ca7-8cac;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1629,7 +1629,7 @@ function onClick() {
     U+8b5c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1732,7 +1732,7 @@ function onClick() {
     U+8a01;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1834,7 +1834,7 @@ function onClick() {
     U+8864;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -1937,7 +1937,7 @@ function onClick() {
     U+86de-86df;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2043,7 +2043,7 @@ function onClick() {
     U+852d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2121,7 +2121,7 @@ function onClick() {
     U+83b3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2210,7 +2210,7 @@ function onClick() {
     U+82a7-82a8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2289,7 +2289,7 @@ function onClick() {
     U+8148;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2368,7 +2368,7 @@ function onClick() {
     U+7ff9;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2447,7 +2447,7 @@ function onClick() {
     U+7ed4;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2516,7 +2516,7 @@ function onClick() {
     U+7dc1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2586,7 +2586,7 @@ function onClick() {
     U+7cc7-7cc9;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2642,7 +2642,7 @@ function onClick() {
     U+7bc0-7bc1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2731,7 +2731,7 @@ function onClick() {
     U+7ac7-7ac8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2825,7 +2825,7 @@ function onClick() {
     U+797b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2903,7 +2903,7 @@ function onClick() {
     U+7839-783c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -2972,7 +2972,7 @@ function onClick() {
     U+770c-770e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3056,7 +3056,7 @@ function onClick() {
     U+7608-7609;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3136,7 +3136,7 @@ function onClick() {
     U+74ee;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3214,7 +3214,7 @@ function onClick() {
     U+73e5-73e6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3300,7 +3300,7 @@ function onClick() {
     U+72db;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3400,7 +3400,7 @@ function onClick() {
     U+7198;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3475,7 +3475,7 @@ function onClick() {
     U+6ffe;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3552,7 +3552,7 @@ function onClick() {
     U+6ed7;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3630,7 +3630,7 @@ function onClick() {
     U+6dc2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3707,7 +3707,7 @@ function onClick() {
     U+6cb1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3798,7 +3798,7 @@ function onClick() {
     U+6b80-6b84;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3871,7 +3871,7 @@ function onClick() {
     U+69fe-6a00;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -3956,7 +3956,7 @@ function onClick() {
     U+68df;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4048,7 +4048,7 @@ function onClick() {
     U+678f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4135,7 +4135,7 @@ function onClick() {
     U+6636;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4215,7 +4215,7 @@ function onClick() {
     U+64f7;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4307,7 +4307,7 @@ function onClick() {
     U+63b7-63bb;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4393,7 +4393,7 @@ function onClick() {
     U+6238;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4478,7 +4478,7 @@ function onClick() {
     U+60f6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4561,7 +4561,7 @@ function onClick() {
     U+5fce-5fd0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4652,7 +4652,7 @@ function onClick() {
     U+5ea0-5ea2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4735,7 +4735,7 @@ function onClick() {
     U+5d2e-5d31;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4815,7 +4815,7 @@ function onClick() {
     U+5bf2-5bf3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4896,7 +4896,7 @@ function onClick() {
     U+5ab1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -4989,7 +4989,7 @@ function onClick() {
     U+597b-597c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5069,7 +5069,7 @@ function onClick() {
     U+582f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5139,7 +5139,7 @@ function onClick() {
     U+5709;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5202,7 +5202,7 @@ function onClick() {
     U+5600-5601;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5277,7 +5277,7 @@ function onClick() {
     U+5516-5517;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5364,7 +5364,7 @@ function onClick() {
     U+53fa;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5457,7 +5457,7 @@ function onClick() {
     U+529a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5540,7 +5540,7 @@ function onClick() {
     U+510f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5614,7 +5614,7 @@ function onClick() {
     U+4fe2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5716,7 +5716,7 @@ function onClick() {
     U+4eb3-4eb6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5800,7 +5800,7 @@ function onClick() {
     U+3105-3126;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5857,7 +5857,7 @@ function onClick() {
     U+2794-2796;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5908,7 +5908,7 @@ function onClick() {
     U+2648-264f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -5942,7 +5942,7 @@ function onClick() {
     U+254a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6030,7 +6030,7 @@ function onClick() {
     U+23a0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6104,7 +6104,7 @@ function onClick() {
     U+207a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6151,7 +6151,7 @@ function onClick() {
     U+56e-579;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6217,7 +6217,7 @@ function onClick() {
     U+2ab;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6268,7 +6268,7 @@ function onClick() {
     U+16d-175;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6459,7 +6459,7 @@ function onClick() {
     U+ff14-ff16;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6648,7 +6648,7 @@ function onClick() {
     U+ff3d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -6841,7 +6841,7 @@ function onClick() {
     U+f012b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -7033,7 +7033,7 @@ function onClick() {
     U+fffd;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -7227,7 +7227,7 @@ function onClick() {
     U+ff0b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -7423,7 +7423,7 @@ function onClick() {
     U+ff0f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -7616,7 +7616,7 @@ function onClick() {
     U+e603;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -7810,7 +7810,7 @@ function onClick() {
     U+ff5c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -8004,7 +8004,7 @@ function onClick() {
     U+e715;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -8197,7 +8197,7 @@ function onClick() {
     U+ffe5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -8392,7 +8392,7 @@ function onClick() {
     U+ff0d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -8585,7 +8585,7 @@ function onClick() {
     U+ff5e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -8776,7 +8776,7 @@ function onClick() {
     U+9ed8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -8967,7 +8967,7 @@ function onClick() {
     U+9f50;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -9164,7 +9164,7 @@ function onClick() {
     U+9c9c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -9356,7 +9356,7 @@ function onClick() {
     U+ff1b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -9546,7 +9546,7 @@ function onClick() {
     U+9f99;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -9735,7 +9735,7 @@ function onClick() {
     U+ff1f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -9918,7 +9918,7 @@ function onClick() {
     U+ff08-ff09;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: LXGW WenKai;
   font-style: normal;
   font-weight: 400;
@@ -10005,7 +10005,7 @@ function onClick() {
     U+ff1a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10031,7 +10031,7 @@ function onClick() {
     U+1f359-1f37e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10073,7 +10073,7 @@ function onClick() {
     U+1f1e6-1f1e8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10161,7 +10161,7 @@ function onClick() {
     U+fee0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10261,7 +10261,7 @@ function onClick() {
     U+af2c-af2d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10338,7 +10338,7 @@ function onClick() {
     U+9f80-9f81;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10414,7 +10414,7 @@ function onClick() {
     U+9e2e-9e2f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10514,7 +10514,7 @@ function onClick() {
     U+9c7f-9c80;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10614,7 +10614,7 @@ function onClick() {
     U+9a7d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10703,7 +10703,7 @@ function onClick() {
     U+98da-98db;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10796,7 +10796,7 @@ function onClick() {
     U+975a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10839,7 +10839,7 @@ function onClick() {
     U+95b8-95c3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10879,7 +10879,7 @@ function onClick() {
     U+94f3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -10935,7 +10935,7 @@ function onClick() {
     U+940e-941a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11032,7 +11032,7 @@ function onClick() {
     U+92ea;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11125,7 +11125,7 @@ function onClick() {
     U+9161-9162;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11222,7 +11222,7 @@ function onClick() {
     U+8ffa;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11321,7 +11321,7 @@ function onClick() {
     U+8e40;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11400,7 +11400,7 @@ function onClick() {
     U+8cbb-8cbc;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11502,7 +11502,7 @@ function onClick() {
     U+8b7d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11603,7 +11603,7 @@ function onClick() {
     U+8a13;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11706,7 +11706,7 @@ function onClick() {
     U+887d-887f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11808,7 +11808,7 @@ function onClick() {
     U+86ef-86f3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11913,7 +11913,7 @@ function onClick() {
     U+8545;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -11992,7 +11992,7 @@ function onClick() {
     U+83c2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12079,7 +12079,7 @@ function onClick() {
     U+82b4-82b6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12156,7 +12156,7 @@ function onClick() {
     U+8160;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12236,7 +12236,7 @@ function onClick() {
     U+8014;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12317,7 +12317,7 @@ function onClick() {
     U+7eeb;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12385,7 +12385,7 @@ function onClick() {
     U+7dd1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12458,7 +12458,7 @@ function onClick() {
     U+7ce7;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12513,7 +12513,7 @@ function onClick() {
     U+7bd1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12603,7 +12603,7 @@ function onClick() {
     U+7ae4;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12698,7 +12698,7 @@ function onClick() {
     U+7989-798a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12774,7 +12774,7 @@ function onClick() {
     U+784b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12848,7 +12848,7 @@ function onClick() {
     U+7721;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -12926,7 +12926,7 @@ function onClick() {
     U+7610-7612;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13011,7 +13011,7 @@ function onClick() {
     U+7508;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13088,7 +13088,7 @@ function onClick() {
     U+73ee-73ef;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13174,7 +13174,7 @@ function onClick() {
     U+72e5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13275,7 +13275,7 @@ function onClick() {
     U+71a4-71a5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13352,7 +13352,7 @@ function onClick() {
     U+7009;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13429,7 +13429,7 @@ function onClick() {
     U+6ed7-6ed8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13507,7 +13507,7 @@ function onClick() {
     U+6dc2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13583,7 +13583,7 @@ function onClick() {
     U+6cac-6cae;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13674,7 +13674,7 @@ function onClick() {
     U+6b80-6b82;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13750,7 +13750,7 @@ function onClick() {
     U+69fa-69fc;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13833,7 +13833,7 @@ function onClick() {
     U+68d0-68d1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -13927,7 +13927,7 @@ function onClick() {
     U+678a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14014,7 +14014,7 @@ function onClick() {
     U+6630;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14092,7 +14092,7 @@ function onClick() {
     U+64f0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14187,7 +14187,7 @@ function onClick() {
     U+63b1-63b5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14273,7 +14273,7 @@ function onClick() {
     U+6225-6226;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14358,7 +14358,7 @@ function onClick() {
     U+60ec;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14440,7 +14440,7 @@ function onClick() {
     U+5fbc;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14528,7 +14528,7 @@ function onClick() {
     U+5e96;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14613,7 +14613,7 @@ function onClick() {
     U+5d24-5d25;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14696,7 +14696,7 @@ function onClick() {
     U+5beb;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14776,7 +14776,7 @@ function onClick() {
     U+5a9e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14870,7 +14870,7 @@ function onClick() {
     U+5966-5968;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -14950,7 +14950,7 @@ function onClick() {
     U+581b-581f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15020,7 +15020,7 @@ function onClick() {
     U+56f7-56f8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15082,7 +15082,7 @@ function onClick() {
     U+55f0-55f3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15158,7 +15158,7 @@ function onClick() {
     U+550c-550e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15246,7 +15246,7 @@ function onClick() {
     U+53e1-53e2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15337,7 +15337,7 @@ function onClick() {
     U+5287;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15419,7 +15419,7 @@ function onClick() {
     U+50fe-5102;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15493,7 +15493,7 @@ function onClick() {
     U+4fd0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15593,7 +15593,7 @@ function onClick() {
     U+4ea2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15677,7 +15677,7 @@ function onClick() {
     U+3128;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15735,7 +15735,7 @@ function onClick() {
     U+279c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15785,7 +15785,7 @@ function onClick() {
     U+2648-2650;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15818,7 +15818,7 @@ function onClick() {
     U+254a-254b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15907,7 +15907,7 @@ function onClick() {
     U+23e9;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -15981,7 +15981,7 @@ function onClick() {
     U+207a-207b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16028,7 +16028,7 @@ function onClick() {
     U+56e-579;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16094,7 +16094,7 @@ function onClick() {
     U+2ab;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16145,7 +16145,7 @@ function onClick() {
     U+16d-175;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16338,7 +16338,7 @@ function onClick() {
     U+ff14-ff16;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16528,7 +16528,7 @@ function onClick() {
     U+ff1e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16722,7 +16722,7 @@ function onClick() {
     U+f012b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -16915,7 +16915,7 @@ function onClick() {
     U+fffd;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -17110,7 +17110,7 @@ function onClick() {
     U+ff0b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -17307,7 +17307,7 @@ function onClick() {
     U+ff0f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -17500,7 +17500,7 @@ function onClick() {
     U+e603;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -17694,7 +17694,7 @@ function onClick() {
     U+ff5c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -17888,7 +17888,7 @@ function onClick() {
     U+e715;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -18082,7 +18082,7 @@ function onClick() {
     U+ffe5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -18277,7 +18277,7 @@ function onClick() {
     U+ff0d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -18470,7 +18470,7 @@ function onClick() {
     U+ff5e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -18661,7 +18661,7 @@ function onClick() {
     U+9ed8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -18852,7 +18852,7 @@ function onClick() {
     U+9f50;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19049,7 +19049,7 @@ function onClick() {
     U+9c9c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19241,7 +19241,7 @@ function onClick() {
     U+ff1b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19431,7 +19431,7 @@ function onClick() {
     U+9f99;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19620,7 +19620,7 @@ function onClick() {
     U+ff1f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19802,7 +19802,7 @@ function onClick() {
     U+ff08-ff09;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19892,7 +19892,7 @@ function onClick() {
     U+ff1a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19906,7 +19906,7 @@ function onClick() {
     U+2116;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19928,7 +19928,7 @@ function onClick() {
     U+20AB;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19954,7 +19954,7 @@ function onClick() {
     U+A720-A7FF;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -19982,7 +19982,7 @@ function onClick() {
     U+FFFD;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20008,7 +20008,7 @@ function onClick() {
     U+1f359-1f37e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20050,7 +20050,7 @@ function onClick() {
     U+1f1e6-1f1e8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20138,7 +20138,7 @@ function onClick() {
     U+fee0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20238,7 +20238,7 @@ function onClick() {
     U+af2c-af2d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20315,7 +20315,7 @@ function onClick() {
     U+9f80-9f81;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20391,7 +20391,7 @@ function onClick() {
     U+9e2e-9e2f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20491,7 +20491,7 @@ function onClick() {
     U+9c7f-9c80;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20591,7 +20591,7 @@ function onClick() {
     U+9a7d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20680,7 +20680,7 @@ function onClick() {
     U+98da-98db;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20773,7 +20773,7 @@ function onClick() {
     U+975a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20816,7 +20816,7 @@ function onClick() {
     U+95b8-95c3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20856,7 +20856,7 @@ function onClick() {
     U+94f3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -20912,7 +20912,7 @@ function onClick() {
     U+940e-941a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21009,7 +21009,7 @@ function onClick() {
     U+92ea;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21102,7 +21102,7 @@ function onClick() {
     U+9161-9162;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21199,7 +21199,7 @@ function onClick() {
     U+8ffa;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21298,7 +21298,7 @@ function onClick() {
     U+8e40;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21377,7 +21377,7 @@ function onClick() {
     U+8cbb-8cbc;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21479,7 +21479,7 @@ function onClick() {
     U+8b7d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21580,7 +21580,7 @@ function onClick() {
     U+8a13;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21683,7 +21683,7 @@ function onClick() {
     U+887d-887f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21785,7 +21785,7 @@ function onClick() {
     U+86ef-86f3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21890,7 +21890,7 @@ function onClick() {
     U+8545;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -21969,7 +21969,7 @@ function onClick() {
     U+83c2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22056,7 +22056,7 @@ function onClick() {
     U+82b4-82b6;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22133,7 +22133,7 @@ function onClick() {
     U+8160;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22213,7 +22213,7 @@ function onClick() {
     U+8014;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22294,7 +22294,7 @@ function onClick() {
     U+7eeb;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22362,7 +22362,7 @@ function onClick() {
     U+7dd1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22435,7 +22435,7 @@ function onClick() {
     U+7ce7;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22490,7 +22490,7 @@ function onClick() {
     U+7bd1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22580,7 +22580,7 @@ function onClick() {
     U+7ae4;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22675,7 +22675,7 @@ function onClick() {
     U+7989-798a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22751,7 +22751,7 @@ function onClick() {
     U+784b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22825,7 +22825,7 @@ function onClick() {
     U+7721;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22903,7 +22903,7 @@ function onClick() {
     U+7610-7612;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -22988,7 +22988,7 @@ function onClick() {
     U+7508;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23065,7 +23065,7 @@ function onClick() {
     U+73ee-73ef;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23151,7 +23151,7 @@ function onClick() {
     U+72e5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23252,7 +23252,7 @@ function onClick() {
     U+71a4-71a5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23329,7 +23329,7 @@ function onClick() {
     U+7009;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23406,7 +23406,7 @@ function onClick() {
     U+6ed7-6ed8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23484,7 +23484,7 @@ function onClick() {
     U+6dc2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23560,7 +23560,7 @@ function onClick() {
     U+6cac-6cae;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23651,7 +23651,7 @@ function onClick() {
     U+6b80-6b82;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23727,7 +23727,7 @@ function onClick() {
     U+69fa-69fc;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23810,7 +23810,7 @@ function onClick() {
     U+68d0-68d1;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23904,7 +23904,7 @@ function onClick() {
     U+678a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -23991,7 +23991,7 @@ function onClick() {
     U+6630;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24069,7 +24069,7 @@ function onClick() {
     U+64f0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24164,7 +24164,7 @@ function onClick() {
     U+63b1-63b5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24250,7 +24250,7 @@ function onClick() {
     U+6225-6226;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24335,7 +24335,7 @@ function onClick() {
     U+60ec;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24417,7 +24417,7 @@ function onClick() {
     U+5fbc;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24505,7 +24505,7 @@ function onClick() {
     U+5e96;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24590,7 +24590,7 @@ function onClick() {
     U+5d24-5d25;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24673,7 +24673,7 @@ function onClick() {
     U+5beb;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24753,7 +24753,7 @@ function onClick() {
     U+5a9e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24847,7 +24847,7 @@ function onClick() {
     U+5966-5968;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24927,7 +24927,7 @@ function onClick() {
     U+581b-581f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -24997,7 +24997,7 @@ function onClick() {
     U+56f7-56f8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25059,7 +25059,7 @@ function onClick() {
     U+55f0-55f3;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25135,7 +25135,7 @@ function onClick() {
     U+550c-550e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25223,7 +25223,7 @@ function onClick() {
     U+53e1-53e2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25314,7 +25314,7 @@ function onClick() {
     U+5287;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25396,7 +25396,7 @@ function onClick() {
     U+50fe-5102;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25470,7 +25470,7 @@ function onClick() {
     U+4fd0;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25570,7 +25570,7 @@ function onClick() {
     U+4ea2;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25654,7 +25654,7 @@ function onClick() {
     U+3128;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25712,7 +25712,7 @@ function onClick() {
     U+279c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25762,7 +25762,7 @@ function onClick() {
     U+2648-2650;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25795,7 +25795,7 @@ function onClick() {
     U+254a-254b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25884,7 +25884,7 @@ function onClick() {
     U+23e9;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -25958,7 +25958,7 @@ function onClick() {
     U+207a-207b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26005,7 +26005,7 @@ function onClick() {
     U+56e-579;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26071,7 +26071,7 @@ function onClick() {
     U+2ab;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26122,7 +26122,7 @@ function onClick() {
     U+16d-175;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26315,7 +26315,7 @@ function onClick() {
     U+ff14-ff16;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26505,7 +26505,7 @@ function onClick() {
     U+ff1e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26699,7 +26699,7 @@ function onClick() {
     U+f012b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -26892,7 +26892,7 @@ function onClick() {
     U+fffd;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -27087,7 +27087,7 @@ function onClick() {
     U+ff0b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -27284,7 +27284,7 @@ function onClick() {
     U+ff0f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -27477,7 +27477,7 @@ function onClick() {
     U+e603;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -27671,7 +27671,7 @@ function onClick() {
     U+ff5c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -27865,7 +27865,7 @@ function onClick() {
     U+e715;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -28059,7 +28059,7 @@ function onClick() {
     U+ffe5;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -28254,7 +28254,7 @@ function onClick() {
     U+ff0d;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -28447,7 +28447,7 @@ function onClick() {
     U+ff5e;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -28638,7 +28638,7 @@ function onClick() {
     U+9ed8;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -28829,7 +28829,7 @@ function onClick() {
     U+9f50;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29026,7 +29026,7 @@ function onClick() {
     U+9c9c;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29218,7 +29218,7 @@ function onClick() {
     U+ff1b;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29408,7 +29408,7 @@ function onClick() {
     U+9f99;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29597,7 +29597,7 @@ function onClick() {
     U+ff1f;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29779,7 +29779,7 @@ function onClick() {
     U+ff08-ff09;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29869,7 +29869,7 @@ function onClick() {
     U+ff1a;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29883,7 +29883,7 @@ function onClick() {
     U+2116;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29905,7 +29905,7 @@ function onClick() {
     U+20AB;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -29931,7 +29931,7 @@ function onClick() {
     U+A720-A7FF;
 }
 /* ── 字体声明 @font-face ── */
-@font-face 
+@font-face {
   font-family: "Noto Serif SC";
   font-style: normal;
   font-display: swap;
@@ -30477,7 +30477,7 @@ function onClick() {
   opacity: 0;
 }
 /* ── 媒体查询 @media ── */
-@media (min-width: 920px) 
+@media (min-width: 920px) {
   .vx-desk-back {
     position: fixed;
     left: 26px;
@@ -30509,7 +30509,7 @@ function onClick() {
   gap: 18px;
 }
 /* ── 媒体查询 @media ── */
-@media (max-width: 560px) 
+@media (max-width: 560px) {
   .vx-grid {
     grid-template-columns: 1fr;
   }

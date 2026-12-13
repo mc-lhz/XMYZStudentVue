@@ -43,7 +43,7 @@ const { identity, size } = props;
   animation: vx-pen-writing-b7bc9f6b .45s ease-in-out infinite alternate;
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes vx-pen-writing-b7bc9f6b 
+@keyframes vx-pen-writing-b7bc9f6b {
   0% {
     transform: translate(-2px) rotate(-8deg);
   }
@@ -143,7 +143,7 @@ const { identity, size } = props;
   pointer-events: none;
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes bind-stamp-in-204de06a 
+@keyframes bind-stamp-in-204de06a {
   0% {
     transform: rotate(-30deg) scale(2.6);
     opacity: 0;

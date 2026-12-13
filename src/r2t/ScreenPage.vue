@@ -333,7 +333,7 @@ body.tally-screen-mode {
   color: #dc2626;
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes popup-rise-8dd12e5f 
+@keyframes popup-rise-8dd12e5f {
   0% {
     transform: translateY(0) scale(.6);
     opacity: 0;
@@ -506,7 +506,7 @@ body.tally-screen-mode {
   opacity: .4;
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes drift-1-8dd12e5f 
+@keyframes drift-1-8dd12e5f {
   0% {
     transform: translate(0) scale(1);
   }
@@ -515,7 +515,7 @@ body.tally-screen-mode {
   }
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes drift-2-8dd12e5f 
+@keyframes drift-2-8dd12e5f {
   0% {
     transform: translate(0) scale(1);
   }
@@ -524,7 +524,7 @@ body.tally-screen-mode {
   }
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes drift-3-8dd12e5f 
+@keyframes drift-3-8dd12e5f {
   0% {
     transform: translate(0) scale(.9);
   }
@@ -533,7 +533,7 @@ body.tally-screen-mode {
   }
 }
 /* ── 动画关键帧 @keyframes ── */
-@keyframes drift-4-8dd12e5f 
+@keyframes drift-4-8dd12e5f {
   0% {
     transform: translate(0) scale(1);
   }
