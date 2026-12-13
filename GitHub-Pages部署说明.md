@@ -42,3 +42,19 @@ Pages 是纯静态托管，真实后端 `api.xmyzstudent.com` 拒绝跨域请求
 - `npm run build -- --base=/XMYZStudentVue/` + 注入脚本：构建通过，资源路径指向 `/XMYZStudentVue/assets/`。
 - 五项验收全绿：build / 语法 / 路由 34/34 / 首页像素 RMS=0 / 动画 0 降级。
 - 业务源码零改动：注入仅作用于 dist 产物，本地 dev 行为完全不变（base 仍 `/XMYZStudent/`、无 mock）。
+
+## 修复记录：voice 组件族 CSS 丢失（生产级还原补全）
+
+**现象**：跨代留声（voices）页面整片失样——页面骨架、纸张卡片、印章、通知弹窗、身份绑定弹窗、画笔动画等样式全部缺失。
+
+**根因**（两层）：
+1. **漏引入**：voice 组件族的样式分两部分。6 个页面级 CSS（`VoicesHomePage.css` 等，带各自 scopeId）已由 `main.js` 全局引入；但两个"共享作用域"CSS —— `voices-theme.css`（`data-v-62cd8186`，VxNoticeHost 通知宿主 + 全局 `.vx-*` 设计系统）与 `useVoiceIdentity.css`（`data-v-204de06a` 绑定弹窗 / `data-v-b7bc9f6b` 画笔）—— 原始产物由入口 JS 全局加载，还原时遗漏。这三个 scopeId 在构建产物里为 0 条，故样式整片丢失。
+2. **CSS 语法缺陷**：这两个文件源自 beautify 还原，302 处 `@font-face`/`@keyframes`/`@media` 声明行的开括号 `{` 被吞（行尾留空格）。浏览器 CSS 解析器容错可运行，但 PostCSS（Vite 6）严格校验会构建失败——这正是当初"绕过"引入的直接原因。
+
+**修复**：
+- `src/main.js` 补上 `voices-theme.css`、`useVoiceIdentity.css` 两行全局引入。
+- 精确补齐全部 302 处缺失的 at-rule 开括号（含 `styles/pages/` 与 `r2t/` 对应内联副本）；经反向还原校验，除补括号外样式内容逐字节未变。
+
+**验证**（本地预览实测，CDP + 计算样式）：
+- 构建通过，产物 CSS 1166846 字节，三个 scopeId 回填 11/20/1 条，3 个 keyframes 各 2 次（定义+引用）。
+- 浏览器 CSSOM 6617 条规则；`.vx-page` 计算 `display:flex`/背景 `rgb(232,226,212)`；`.vx-notice-mask[data-v-62cd8186]` 计算 `position:fixed`/padding `88.74px 20px 20px`；`.bind-confirm-mask[data-v-204de06a]` 计算 `position:fixed` —— 样式真实命中。
